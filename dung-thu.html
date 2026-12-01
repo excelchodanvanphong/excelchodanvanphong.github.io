@@ -150,9 +150,16 @@
           f.reset();
         } else bao(LOI[kq && kq.loi] || LOI['loi-may-chu']);
       }
+      var q = { hanh_dong: 'dang_ky', email: email, word: f.word.value, he: f.he.value, loai_vb: f.loai_vb.value, web: f.web.value };
+      var chuoi = Object.keys(q).map(function (k) { return k + '=' + encodeURIComponent(q[k]); }).join('&');
+      /* fetch không gửi cookie: máy đang đăng nhập Google vẫn gọi được (thẻ script mang cookie bị Google chặn). */
+      if (window.fetch) {
+        fetch(MAY_CHU + '?' + chuoi, { credentials: 'omit' }).then(function (r) { return r.json(); })
+          .then(function (kq) { if (!xong) ketThuc(kq); }, function () { if (!xong) ketThuc({ ok: false, loi: 'loi-may-chu' }); });
+        return;
+      }
       window[cb] = ketThuc;
-      var q = { hanh_dong: 'dang_ky', cb: cb, email: email, word: f.word.value, he: f.he.value, loai_vb: f.loai_vb.value, web: f.web.value };
-      s.src = MAY_CHU + '?' + Object.keys(q).map(function (k) { return k + '=' + encodeURIComponent(q[k]); }).join('&');
+      s.src = MAY_CHU + '?' + chuoi + '&cb=' + cb;
       s.onerror = function () { if (!xong) ketThuc({ ok: false, loi: 'loi-may-chu' }); };
       document.body.appendChild(s);
     });
