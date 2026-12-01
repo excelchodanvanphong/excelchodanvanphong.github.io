@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dùng thử add-in Word Văn bản chuẩn NĐ30 - 7 ngày</title>
+  <meta name="description" content="Add-in Word dựng văn bản đúng thể thức Nghị định 30 từ phần nội dung: Quốc hiệu, số, ngày, Kính gửi, nơi nhận, chữ ký. Dùng thử 7 ngày đủ tính năng, mã gửi qua email.">
+  <meta property="og:title" content="Dùng thử add-in Word Văn bản chuẩn NĐ30">
+  <meta property="og:description" content="Gõ phần nội dung, bấm Dựng là đủ khung văn bản đúng Nghị định 30. Dùng thử 7 ngày.">
+  <link rel="icon" href="word-addin/anh/icon-64.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .viec { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 22px 0; padding: 0; list-style: none; }
+    @media (max-width: 640px) { .viec { grid-template-columns: 1fr; } }
+    .viec li { background: var(--giay); border: 1px solid var(--vien); border-radius: 12px; padding: 14px 16px; }
+    .viec li.chinh { grid-column: 1 / -1; border: 2px solid var(--xanh); }
+    .viec b { display: block; font-size: 17px; margin-bottom: 2px; }
+    .viec span { color: var(--chu-phu); font-size: 15px; }
+    .the-dk { background: var(--giay); border: 1px solid var(--vien); border-radius: var(--bo); box-shadow: var(--bong); padding: 20px; margin: 26px 0; max-width: 560px; }
+    .the-dk h2 { margin: 0 0 4px; font-size: 22px; }
+    .the-dk label { display: block; font-weight: 600; margin: 14px 0 4px; }
+    .the-dk input[type=email], .the-dk select { width: 100%; font: inherit; padding: 10px 12px; border: 1px solid var(--vien); border-radius: 10px; background: var(--nen); color: var(--chu); }
+    .the-dk .dong-tick { display: flex; gap: 8px; align-items: flex-start; font-weight: 400; font-size: 14px; color: var(--chu-phu); }
+    .the-dk .dong-tick input { margin-top: 4px; }
+    .the-dk button { margin-top: 16px; width: 100%; font: inherit; font-weight: 800; font-size: 17px; padding: 13px; border: 0; border-radius: 12px; background: var(--xanh); color: #fff; cursor: pointer; }
+    .the-dk button:disabled { opacity: .6; cursor: wait; }
+    .bay { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+    .tb { margin-top: 14px; padding: 12px 14px; border-radius: 12px; font-weight: 600; }
+    .tb.dat { background: var(--xanh-nhat); color: var(--xanh-dam); }
+    .tb.loi { background: var(--do-nhat); color: var(--do); }
+    .ghi { color: var(--chu-phu); font-size: 14px; }
+    .buoc-cai { padding-left: 22px; }
+    .buoc-cai li { margin: 6px 0; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <header class="dau">
+    <div class="khung">
+      <a class="logo" href="./"><span class="logo-o">X</span><span>Excel cho dân văn phòng</span></a>
+      <nav class="menu" aria-label="Mục chính">
+        <a href="./#bai-moi">Bài học</a>
+        <a href="soat-van-ban.html">Soát văn bản</a>
+        <a aria-current="page" href="dung-thu.html">Add-in Word</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="muc">
+      <div class="khung">
+        <span class="nhan">Dùng thử 7 ngày · Đủ tính năng · Word trên Windows</span>
+        <h1 style="font-size:clamp(28px,4.4vw,44px)">Gõ phần nội dung, bấm <em>Dựng</em> là ra văn bản đúng Nghị định 30</h1>
+        <p class="dan" style="color:var(--chu-phu);max-width:46em">Add-in Word "Văn bản chuẩn NĐ30" dựng đủ khung văn bản theo Phụ lục I Nghị định 30/2020/NĐ-CP: Quốc hiệu, Tiêu ngữ, tên cơ quan, số, ngày, Kính gửi, nơi nhận, khối chữ ký. Phông, cỡ chữ, giãn dòng, lùi đầu dòng sửa luôn một lần.</p>
+
+        <ul class="viec">
+          <li class="chinh"><b>1. Dựng</b><span>Văn bản gõ lộn xộn, thiếu khung: add-in nhận ra loại văn bản, trích yếu, người ký, rồi dựng lại đúng thể thức ngay trong văn bản đang mở. Tên cơ quan, người ký khai một lần, lần sau tự điền. Quyết định có dòng thẩm quyền ban hành; phụ lục đánh số trang lại từ 1. Số và ngày để trống chờ văn thư.</span></li>
+          <li><b>2. Sửa nhanh</b><span>Các ô tick sẵn: lề, khổ A4, phông Times New Roman, cỡ chữ, giãn dòng, màu chữ. Bấm một lần, mở bản đã sửa, bản gốc giữ nguyên.</span></li>
+          <li><b>3. Soát</b><span>Đếm lỗi thể thức, mỗi lỗi ghi rõ mục nào của Nghị định 30 và cách sửa.</span></li>
+          <li><b>4. Khuôn</b><span>5 khuôn văn bản (công văn, báo cáo, tờ trình, kế hoạch, quyết định) bấm là ra trang đúng thể thức.</span></li>
+          <li><b>5. Khối</b><span>Văn bản đang làm dở: chèn riêng khối đầu văn bản hoặc khối nơi nhận, chữ ký.</span></li>
+        </ul>
+
+        <form class="the-dk" id="dk" novalidate>
+          <h2>Nhận mã dùng thử qua email</h2>
+          <p class="ghi">Mã và link bộ cài gửi tới email trong vài phút. Mỗi email một mã, mỗi máy dùng thử một lần.</p>
+
+          <label for="email">Email nhận mã</label>
+          <input type="email" id="email" name="email" autocomplete="email" required placeholder="ten@gmail.com">
+
+          <label for="word">Word đang dùng</label>
+          <select id="word" name="word">
+            <option value="">Không rõ</option>
+            <option>Microsoft 365</option><option>Word 2024</option><option>Word 2021</option><option>Word 2019</option><option>Word 2016</option>
+            <option value="cu">Word 2013 trở về trước</option>
+          </select>
+
+          <label for="he">Máy tính</label>
+          <select id="he" name="he">
+            <option value="windows">Windows 10 hoặc 11</option>
+            <option value="mac">Mac</option>
+          </select>
+
+          <label for="loai_vb">Văn bản hay làm nhất</label>
+          <select id="loai_vb" name="loai_vb">
+            <option>Công văn</option><option>Báo cáo</option><option>Tờ trình</option><option>Kế hoạch</option><option>Quyết định</option><option>Khác</option>
+          </select>
+
+          <div class="bay" aria-hidden="true"><label>Trang web <input type="text" name="web" tabindex="-1" autocomplete="off"></label></div>
+
+          <label class="dong-tick"><input type="checkbox" id="dong-y" required> <span>Tôi đồng ý nhận email về add-in này. Email chỉ dùng để gửi mã, hỗ trợ và báo bản mới; kênh không chuyển cho ai. Trả lời "dừng" là thôi nhận.</span></label>
+
+          <button type="submit" id="nut">Gửi mã dùng thử cho tôi</button>
+          <div id="tb" class="tb" role="status" aria-live="polite" hidden></div>
+        </form>
+
+        <h2>Cài trong 3 bước</h2>
+        <ol class="buoc-cai">
+          <li>Mở email trên máy tính Windows, tải bộ cài, giải nén, nhấp đúp <b>CaiDat.cmd</b>.</li>
+          <li>Mở Word, thẻ Home, bấm nút <b>Văn bản NĐ30</b> ở cuối dải nút.</li>
+          <li>Dán mã dùng thử vào ô kích hoạt.</li>
+        </ol>
+        <p class="ghi">Cần Windows 10/11, Word 2016, 2019, 2021, 2024 hoặc Microsoft 365, có mạng khi kích hoạt. Chưa có bản cho Mac, Word 2013 trở về trước. Word 2016 tới 2021 không cho add-in đổi lề ngay trên văn bản, nên phần lề add-in sửa trên bản sao. Hết 7 ngày add-in khoá, văn bản đã soạn vẫn mở và sửa bình thường.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="chan">
+    <div class="khung">
+      <p><b>Word Excel cho dân văn phòng</b> · kênh TikTok @aichovanphong</p>
+      <p>Add-in dựng và soát thể thức theo quy tắc, không thay việc đọc lại và không thay ý kiến của văn thư cơ quan. Không soạn văn bản mật trên máy dùng chung. Văn bản của anh chị xử lý ngay trong Word trên máy, không gửi lên máy chủ; máy chủ chỉ nhận email đăng ký và mã kích hoạt.</p>
+      <p>© 2026</p>
+    </div>
+  </footer>
+
+  <script>
+  (function () {
+    var MAY_CHU = 'https://script.google.com/macros/s/AKfycbxKir4paPBTQWAbwexuujO1Jhzg_DSzu7wijd_ZxGcJWe3CItBGoFVIDqnCqP-6EuRo/exec';
+    var f = document.getElementById('dk'), nut = document.getElementById('nut'), tb = document.getElementById('tb');
+    var LOI = {
+      'email-sai': 'Email chưa đúng, anh chị gõ lại giúp.',
+      'mac': 'Add-in chưa có bản cho Mac. Kênh chưa gửi mã để khỏi mất lượt dùng thử của anh chị.',
+      'da-gui-du': 'Email này đã nhận mã 3 lần. Anh chị tìm trong hộp thư (cả mục Quảng cáo, Thư rác) với tiêu đề "Mã dùng thử add-in", hoặc trả lời email đó để kênh hỗ trợ.',
+      'qua-tai': 'Hôm nay đã hết lượt gửi mã. Anh chị đăng ký lại vào ngày mai giúp kênh.',
+      'chua-cai-khoa': 'Máy chủ đang bảo trì, anh chị thử lại sau ít phút.',
+      'loi-may-chu': 'Máy chủ gặp lỗi, anh chị thử lại sau ít phút.'
+    };
+    function bao(chu, dat) { tb.hidden = false; tb.className = 'tb ' + (dat ? 'dat' : 'loi'); tb.textContent = chu; }
+
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var email = f.email.value.trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { bao(LOI['email-sai']); f.email.focus(); return; }
+      if (f.he.value === 'mac') { bao(LOI.mac); return; }
+      if (f.word.value === 'cu') { bao('Word 2013 trở về trước không chạy được add-in này. Kênh chưa gửi mã để khỏi mất lượt dùng thử của anh chị.'); return; }
+      if (!document.getElementById('dong-y').checked) { bao('Anh chị tick ô đồng ý nhận email để kênh gửi mã.'); return; }
+
+      nut.disabled = true; nut.textContent = 'Đang gửi...';
+      var cb = 'nd30dk' + Date.now(), s = document.createElement('script'), xong = false;
+      var hen = setTimeout(function () { if (!xong) ketThuc({ ok: false, loi: 'loi-may-chu' }); }, 25000);
+      function ketThuc(kq) {
+        xong = true; clearTimeout(hen); delete window[cb]; if (s.parentNode) s.parentNode.removeChild(s);
+        nut.disabled = false; nut.textContent = 'Gửi mã dùng thử cho tôi';
+        if (kq && kq.ok) {
+          bao(kq.gui_lai ? 'Kênh đã gửi lại mã cũ tới ' + email + '. Xem hộp thư (cả mục Quảng cáo, Thư rác).'
+                         : 'Đã gửi mã tới ' + email + '. Mở email trên máy tính Windows để tải bộ cài. Không thấy thì xem mục Quảng cáo, Thư rác.', true);
+          f.reset();
+        } else bao(LOI[kq && kq.loi] || LOI['loi-may-chu']);
+      }
+      window[cb] = ketThuc;
+      var q = { hanh_dong: 'dang_ky', cb: cb, email: email, word: f.word.value, he: f.he.value, loai_vb: f.loai_vb.value, web: f.web.value };
+      s.src = MAY_CHU + '?' + Object.keys(q).map(function (k) { return k + '=' + encodeURIComponent(q[k]); }).join('&');
+      s.onerror = function () { if (!xong) ketThuc({ ok: false, loi: 'loi-may-chu' }); };
+      document.body.appendChild(s);
+    });
+  })();
+  </script>
+  <script src="thoat-tiktok.js"></script>
+</body>
+</html>
