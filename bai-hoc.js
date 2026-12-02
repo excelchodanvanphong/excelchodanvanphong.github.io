@@ -1,6 +1,40 @@
 /* Sinh tự động bằng dong_bo_web.py bai-hoc, không sửa tay. */
 window.BAI_HOC = [
  {
+  "ma": "148",
+  "ten": "Tập 105: Khối Nơi nhận sai 5 chỗ",
+  "ngay": "2026-12-02",
+  "video": "7714492481118735636",
+  "tom_tat": "",
+  "loi": [
+   "Khối Nơi nhận anh em chép mỗi ngày đang sai 5 chỗ, đếm thử coi được mấy!",
+   "Dừng lại đếm thử đi. Đáp án: năm chỗ!",
+   "Nghị định 30 ghi: chữ Nơi nhận nghiêng, đậm, cỡ 12; danh sách cỡ 11, gạch đầu dòng.",
+   "Đầu dòng là gạch ngang, không phải dấu cộng. Chữ Lưu phải có dấu hai chấm.",
+   "Khoan! Dòng cuối không phải chấm phẩy, mà là dấu chấm.",
+   "Sửa xong nè: gọn, đúng, văn thư khỏi gạch."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "146",
+  "ten": "Tập 104: Nhân dân hoa khi đứng riêng, thường trong tên cơ quan",
+  "ngay": "2026-12-01",
+  "video": "7714303406671711494",
+  "tom_tat": "",
+  "loi": [
+   "Chữ nhân dân này anh em viết hoa hay viết thường? Coi chừng sai cả hai!",
+   "Nghị định 30 ghi: Nhân dân, Nhà nước là trường hợp đặc biệt, viết hoa.",
+   "Đứng riêng thì viết hoa. Nhưng nằm trong tên cơ quan thì viết thường: Hội đồng nhân dân, Ủy ban nhân dân.",
+   "Khoan! Danh hiệu Nghệ sĩ Nhân dân thì lại viết hoa.",
+   "Bấm Ctrl H, bấm More, tích Match case để tìm đúng chữ cần sửa. Hết bị trả nha.",
+   "Đố nhanh: nhìn hai dòng này, dòng nào đúng? Gửi cho đồng nghiệp coi ai đúng nha."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
   "ma": "143",
   "ten": "Tập 103: TM. đứng trước tên tập thể",
   "ngay": "2026-12-01",
@@ -113,39 +147,6 @@ window.BAI_HOC = [
    "Khoan! Huân chương Sao vàng thì chữ vàng viết thường, đúng ví dụ trong Nghị định.",
    "Sửa: Huân chương Lao động hạng Ba.",
    "Còn 3 chỗ nữa, follow kênh nha."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "114",
-  "ten": "Đố: ngày 5 tháng 3 sai ở đâu? Ngày 05, tháng 3 không thêm 0",
-  "ngay": "2026-11-22",
-  "video": "7710848148331040021",
-  "tom_tat": "",
-  "loi": [
-   "Đố anh em: ngày 5 tháng 3, dòng này sai ở đâu?",
-   "Ngày dưới 10 và tháng 1, 2 phải thêm số 0 phía trước.",
-   "Còn tháng 3 trở đi thì không phải thêm, ghi tháng 3 là đủ.",
-   "Nghị định 30 ghi: ngày nhỏ hơn 10, tháng 1, 2 ghi thêm số 0.",
-   "Sửa: ngày 05 tháng 3. Trùng ngày ký Nghị định 30 luôn."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "113",
-  "ten": "3 cặp đánh số dễ nhầm: 1)→1., a/→a), f→g",
-  "ngay": "2026-11-22",
-  "video": "7710789826110360853",
-  "tom_tat": "",
-  "loi": [
-   "3 cặp đánh số dễ nhầm, cặp thứ 3 ít ai để ý!",
-   "Một: khoản là 1 chấm, không phải 1 đóng ngoặc.",
-   "Hai: điểm là a đóng ngoặc, không phải a gạch chéo.",
-   "Ba: sau e là g, tiếng Việt không có f.",
-   "Cả ba cùng một chỗ trong Nghị định 30: cách trình bày khoản, điểm.",
-   "Sửa cả ba: khoản 1., điểm a), sau e) là g)."
   ],
   "ghim": "",
   "tep": null
