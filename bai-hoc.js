@@ -1,6 +1,150 @@
 /* Sinh tự động bằng dong_bo_web.py bai-hoc, không sửa tay. */
 window.BAI_HOC = [
  {
+  "ma": "151",
+  "ten": "Facebook/YouTube: hướng dẫn chậm trộn thư giấy mời, 7 bước làm theo",
+  "ngay": "2026-12-05",
+  "video": "7715585876641844501",
+  "tom_tat": "",
+  "loi": [
+   "Làm giấy mời cho 40 người chỉ trong một lần. Anh chị mở Word, Excel lên, làm theo mình từng bước nha.",
+   "Bước 1. Trong Excel, dòng đầu tiên ghi tiêu đề: Họ tên, Chức vụ, Đơn vị. Mỗi người một dòng. Lưu file rồi đóng Excel lại.",
+   "Bước 2. Mở giấy mời trong Word. Sau chữ trân trọng kính mời, để trống chỗ ghi tên.",
+   "Bước 3. Vào thẻ Mailings, bấm Start Mail Merge, chọn Letters.",
+   "Bước 4. Bấm Select Recipients, chọn Use an Existing List.",
+   "Tìm tới file Excel danh sách, bấm Open.",
+   "Word hỏi lấy trang tính nào. Chọn trang có danh sách, giữ dấu tick dòng đầu là tiêu đề, rồi bấm OK.",
+   "Bước 5. Bấm chuột ngay sau chữ kính mời. Vào Insert Merge Field, chọn Họ tên.",
+   "Gõ dấu phẩy, cách một khoảng, chèn tiếp Chức vụ. Thêm dấu phẩy nữa, chèn Đơn vị.",
+   "Bước 6. Bấm Preview Results để xem thử người đầu tiên.",
+   "Bấm mũi tên để xem người kế tiếp. Tên đổi đúng theo danh sách.",
+   "Bước 7. Bấm Finish and Merge, chọn Edit Individual Documents.",
+   "Chọn All, bấm OK.",
+   "Word mở ra một file mới, đủ 40 trang, mỗi trang một người. Lướt kiểm vài trang rồi in hoặc lưu."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "164",
+  "ten": "Tập 116: phụ lục ký số không hiện hình dấu, góc phải trên chỉ số ký hiệu + thời gian ký cỡ 10; chung tệp thì không ký phụ lục",
+  "ngay": "2026-12-04",
+  "video": "7715298806627192084",
+  "tom_tat": "",
+  "loi": [
+   "Phụ lục ký số mà hiện con dấu đỏ là sai rồi anh em!",
+   "Phụ lục tách riêng tệp thì văn thư ký số, nhưng hình con dấu không hiển thị.",
+   "Khoan! Góc trên bên phải chỉ hiện số, ký hiệu và thời gian ký, cỡ 10, màu đen.",
+   "Còn phụ lục chung một tệp với văn bản chính thì không ký số lên phụ lục nữa.",
+   "Nghị định 30: hình ảnh chữ ký số của cơ quan trên văn bản kèm theo không hiển thị.",
+   "Sửa lại vậy là chuẩn."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "163",
+  "ten": "Tập 115: văn bản ký số sai 3 chỗ hình ảnh: chữ ký xanh, .png nền trong suốt, dấu trùm 1/3 bên trái",
+  "ngay": "2026-12-04",
+  "video": "7715201427244600597",
+  "tom_tat": "",
+  "loi": [
+   "Văn bản ký số này sai ba chỗ hình ảnh!",
+   "Chữ ký màu đen, ảnh có nền trắng, con dấu lại trùm qua bên phải.",
+   "Khoan! Hình chữ ký phải là chữ ký thật trên giấy, màu xanh, nền trong suốt.",
+   "Con dấu màu đỏ, đúng kích thước thật, trùm khoảng một phần ba chữ ký về bên trái.",
+   "Nghị định 30 ghi rõ hình chữ ký người ký và hình dấu của cơ quan.",
+   "Sửa đủ ba chỗ này là văn bản điện tử đúng chuẩn Nghị định 30."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "162",
+  "ten": "Tập 114: dòng chữ nhỏ cuối công văn = ký hiệu người soạn thảo + số bản, in hoa, cỡ 11, đứng",
+  "ngay": "2026-12-04",
+  "video": "7715419144912604436",
+  "tom_tat": "",
+  "loi": [
+   "Dòng chữ nhỏ cuối công văn này, ít ai biết nó tên gì!",
+   "Đây là ký hiệu người soạn thảo và số lượng bản phát hành, ít ai để ý.",
+   "Nhiều anh em gõ chữ thường, cỡ 13, in nghiêng như vầy là sai.",
+   "Nghị định 30: ký hiệu bằng chữ in hoa, số lượng bản bằng chữ số Ả Rập, cỡ 11, kiểu đứng.",
+   "Sửa lại: chữ in hoa, cỡ 11, kiểu đứng là chuẩn.",
+   "Văn bản có sai sót, nhìn dòng này là biết ai soạn, in ra mấy bản."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "159",
+  "ten": "Tập 111: có giấy ủy quyền ghi TUQ., không TL.",
+  "ngay": "2026-12-03",
+  "video": "7714924960359222580",
+  "tom_tat": "",
+  "loi": [
+   "Được Giám đốc ủy quyền ký mà ghi TL. là sai nha anh em!",
+   "Có giấy ủy quyền trong tay mà vẫn ghi TL., chỉ vì quen tay.",
+   "Khoan! Thừa lệnh là TL., thừa ủy quyền là TUQ., hai chữ khác nhau, đừng ghi lẫn.",
+   "Nghị định 30: ký thừa ủy quyền thì ghi TUQ. trước chức vụ người đứng đầu.",
+   "Sửa lại: TUQ. Giám đốc, dòng dưới là chức vụ của người ký.",
+   "Chữ TUQ. in hoa, đứng, đậm, cỡ 13 đến 14 nha."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "155",
+  "ten": "Bảng tra chữ viết tắt tên loại, 3 bẫy QyĐ CTr TTr (NĐ 30 PL III mục I), làm lại đề tài 141",
+  "ngay": "2026-12-03",
+  "video": "7714832572450114837",
+  "tom_tat": "",
+  "loi": [
+   "Văn bản Quy định mà ghi QĐ là sai nha anh em!",
+   "Bảng chữ viết tắt theo Nghị định 30 đây, chụp lại liền.",
+   "Quy định là QyĐ, vì QĐ là Quyết định. Chương trình là CTr, vì CT là Chỉ thị.",
+   "Tờ trình là TTr, không phải TT.",
+   "Giấy gì cũng có chữ G: GUQ, GM, GGT, GNP.",
+   "Phụ lục III Nghị định 30 ghi rõ cả bảng."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "150",
+  "ten": "Facebook Reels: 40 giấy mời, bấm 1 lần",
+  "ngay": "2026-12-03",
+  "video": "7715026561988185396",
+  "tom_tat": "",
+  "loi": [
+   "Chiều mai họp 40 người, anh chị còn gõ tay từng cái giấy mời hả?",
+   "Khoan! Giấy mời đúng mẫu không có dòng Kính gửi đâu.",
+   "Mẫu 1.7 Nghị định 30: tên, chức vụ, đơn vị ghi ngay sau chữ kính mời.",
+   "Một: danh sách để Excel, ba cột.",
+   "Hai: qua Word, thẻ Mailings, bấm Select Recipients, chọn file Excel.",
+   "Insert Merge Field, chèn ba trường sau chữ kính mời.",
+   "Ba: Finish and Merge, Edit Individual Documents, OK.",
+   "Bốn mươi tờ, mỗi tờ một tên, không sót ai."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "153",
+  "ten": "Đố nhanh: 4 dòng ngày tháng chỉ 1 đúng, bẫy tháng 02 (NĐ 30 PL I II.4 b, c), làm lại đề tài 49/72",
+  "ngay": "2026-12-02",
+  "video": "7714648294869241109",
+  "tom_tat": "",
+  "loi": [
+   "Bốn dòng ngày tháng này chỉ một dòng đúng. Anh em có ba giây!",
+   "Đáp án D! Ai chọn A là dính bẫy tháng 2 đó.",
+   "Nghị định 30 ghi: ngày dưới 10, tháng 1, tháng 2 thêm số 0; sau địa danh có dấu phẩy.",
+   "Sửa ba dòng sai: A thêm 0 ở tháng, B thêm 0 ở ngày, C thêm dấu phẩy."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
   "ma": "148",
   "ten": "Tập 105: Khối Nơi nhận sai 5 chỗ",
   "ngay": "2026-12-02",
@@ -97,56 +241,6 @@ window.BAI_HOC = [
    "Khoan! Phải ghi hai dòng: trên là TL. Giám đốc, dưới mới là chức của người ký.",
    "Sửa: TL. Giám đốc, dòng dưới Trưởng phòng, rồi họ tên.",
    "Follow kênh, mỗi ngày một lỗi văn bản nha."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "123",
-  "ten": "Tưởng đúng 8/9: Bộ luật Lao động",
-  "ngay": "2026-11-27",
-  "video": "7712617718876278068",
-  "tom_tat": "",
-  "loi": [
-   "Cùng là tên một bộ luật, sao chỗ viết hoa, chỗ lại viết thường?",
-   "Bộ Luật Lao Động, nhiều người viết hoa cả bốn chữ cho trang trọng.",
-   "Nghị định 30 nói gọn: viết hoa chữ đầu tên loại văn bản và chữ đầu của tên gọi.",
-   "Khoan! Luật Tổ chức Quốc hội thì chữ Quốc hội vẫn viết hoa, vì đó là tên cơ quan.",
-   "Sửa: Bộ luật Lao động.",
-   "Còn 1 chỗ nữa, follow kênh nha."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "131",
-  "ten": "Gom Tưởng đúng 1–4: dòng sai 4 chữ hoa",
-  "ngay": "2026-11-26",
-  "video": "7712329999784660245",
-  "tom_tat": "",
-  "loi": [
-   "Lỗi một: Sở Tài chính, chữ c viết thường.",
-   "Lỗi hai: Nghị định 30 nói gọn, viện dẫn thì khoản viết thường.",
-   "Khoan! Thứ hai dính hai lỗi: thứ viết thường, Hai viết hoa.",
-   "Sửa: khoản 2, Sở Tài chính, thứ Hai.",
-   "Còn 5 chỗ nữa, follow kênh nha."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "127",
-  "ten": "Tưởng đúng 6/9: Huân chương Lao động hạng Ba",
-  "ngay": "2026-11-26",
-  "video": "7712429678882983188",
-  "tom_tat": "",
-  "loi": [
-   "Huân chương hạng Ba, chữ Ba phải viết hoa, anh em biết chưa?",
-   "Cuối năm làm hồ sơ thi đua, Huân chương lao động hạng ba gõ đi gõ lại.",
-   "Nghị định 30 nói gọn: tên huân chương, danh hiệu viết hoa chữ đầu, cả chữ chỉ hạng.",
-   "Khoan! Huân chương Sao vàng thì chữ vàng viết thường, đúng ví dụ trong Nghị định.",
-   "Sửa: Huân chương Lao động hạng Ba.",
-   "Còn 3 chỗ nữa, follow kênh nha."
   ],
   "ghim": "",
   "tep": null
