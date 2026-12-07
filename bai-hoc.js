@@ -1,6 +1,58 @@
 /* Sinh tự động bằng dong_bo_web.py bai-hoc, không sửa tay. */
 window.BAI_HOC = [
  {
+  "ma": "166",
+  "ten": "Shift+F3 đổi chữ hoa, bẫy tên cơ quan giữa câu",
+  "ngay": "2026-12-07",
+  "video": "7716312543182048532",
+  "tom_tat": "",
+  "loi": [
+   "Quên bật Caps Lock, tên văn bản ra chữ thường? Đừng xoá gõ lại!",
+   "Bôi đen, bấm Shift F3. Lần một hoa đầu chữ, lần hai in hoa hết.",
+   "Nghị định 30: tên loại văn bản in hoa, đứng, đậm. Hai lần bấm là đúng chuẩn.",
+   "Nhưng khoan! Tên cơ quan giữa câu mà bấm phím này, ra Ủy Ban Nhân Dân Tỉnh, hoa hết mọi chữ.",
+   "Phụ lục II chỉ cho viết hoa chữ đầu của cụm chỉ loại cơ quan.",
+   "Cách đúng: chỉ bôi đen chữ cái đầu, bấm Shift F3 một lần. Xong!",
+   "Laptop không ăn phím F3 thì bấm thêm Fn, hoặc vào Home, nút Aa, chọn UPPERCASE."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "145",
+  "ten": "Tập 105: Viết hoa tên ngày lễ, đếm 4 chữ hoa sai",
+  "ngay": "2026-12-06",
+  "video": "7715947927516220693",
+  "tom_tat": "",
+  "loi": [
+   "Câu chào mừng này sai bốn chữ hoa, anh em đếm ra mấy chữ?",
+   "Dừng lại đếm thử đi. Đáp án: bốn chỗ!",
+   "Nghị định 30 ghi: tên ngày lễ chỉ viết hoa chữ đầu của tên gọi.",
+   "Chữ ngày viết thường. Quốc khánh thì khánh thường. Phụ nữ Việt Nam thì nữ thường.",
+   "Khoan! Mẫu trong Nghị định ghi ngày lễ bằng gạch nối: hai gạch chín, một gạch năm.",
+   "Sửa xong nè: chữ ngày viết thường, chỉ hoa chữ đầu tên ngày lễ."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "157",
+  "ten": "Tập 109: Quyền Giám đốc ghi Q., không KT., không viết nguyên chữ QUYỀN; Giám đốc vắng thì vẫn KT.",
+  "ngay": "2026-12-05",
+  "video": "7715742090856008981",
+  "tom_tat": "",
+  "loi": [
+   "Quyền Giám đốc mà ghi KT. là sai rồi anh em!",
+   "KT. là ký thay. Còn viết nguyên chữ Quyền ra cũng sai luôn.",
+   "Khoan! Đơn vị chưa có Giám đốc, cấp phó được giao quyền thì ghi Q. có dấu chấm.",
+   "Nghị định 30: được giao quyền cấp trưởng thì ghi Q. trước chức vụ người đứng đầu.",
+   "Còn Giám đốc chỉ đi công tác vắng, phó ký thì vẫn ghi KT. như thường.",
+   "Sửa lại vậy là chuẩn: Q. Giám đốc, in hoa, đứng, đậm."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
   "ma": "151",
   "ten": "Facebook/YouTube: hướng dẫn chậm trộn thư giấy mời, 7 bước làm theo",
   "ngay": "2026-12-05",
