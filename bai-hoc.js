@@ -1,6 +1,61 @@
 /* Sinh tự động bằng dong_bo_web.py bai-hoc, không sửa tay. */
 window.BAI_HOC = [
  {
+  "ma": "169",
+  "ten": "Gom dấu phẩy, chấm phẩy: thành phần họp, Kính gửi, căn cứ, Nơi nhận, địa danh",
+  "ngay": "2026-12-08",
+  "video": "7716683789866388757",
+  "tom_tat": "",
+  "loi": [
+   "Đổi đúng một dấu, bốn người còn lại hai!",
+   "Giấy mời gõ toàn dấu phẩy: tên, phẩy, chức vụ, phẩy, rồi tới người kế. Đếm lộn là phải.",
+   "Nhớ gọn vầy: trong mỗi người đã có dấu phẩy, thì giữa hai người đặt chấm phẩy.",
+   "Khoan! Có chỗ Nghị định 30 định sẵn dấu, khỏi đoán. Kính gửi nhiều nơi: cuối dòng chấm phẩy.",
+   "Căn cứ, Nơi nhận cũng vậy. Dòng cuối cùng mới chấm.",
+   "Nghị định ghi rõ từng dấu như vầy.",
+   "Riêng sau địa danh, và sau chữ VT ở dòng Lưu, là dấu phẩy.",
+   "Đủ bộ đây. Anh em chụp lại, lần sau nhìn là gõ."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "168",
+  "ten": "Chữ ký đẩy bằng dấu cách lệch khi đổi cỡ Nơi nhận; bảng ẩn viền",
+  "ngay": "2026-12-07",
+  "video": "7716519205054483732",
+  "tom_tat": "",
+  "loi": [
+   "Đẩy chữ ký sang phải bằng dấu cách, đổi cỡ chữ Nơi nhận là trôi lệch hết!",
+   "Lúc toàn cỡ 14 thì thẳng. Bật nút hiện ký tự mới thấy, cả dãy dấu cách.",
+   "Mà Nghị định 30 bắt Nơi nhận cỡ 12, danh sách cỡ 11. Đổi cỡ là mỗi dòng co một kiểu.",
+   "Cách chuẩn: Insert, Table, bảng một dòng hai cột.",
+   "Cột trái để Nơi nhận, cột phải chức vụ, họ tên, canh giữa.",
+   "Vào thẻ Table Design, bấm Borders, chọn No Border là xong.",
+   "Viền ẩn đi, đổi cỡ thoải mái, chữ ký vẫn đứng yên."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "167",
+  "ten": "Số hiệu 30/2020/NĐ-CP bị bẻ đôi: Nonbreaking Hyphen, Replace ^~",
+  "ngay": "2026-12-07",
+  "video": "7716410078018030868",
+  "tom_tat": "",
+  "loi": [
+   "Số hiệu Nghị định bị bẻ đôi thế này, sếp gạch ngay!",
+   "Word được ngắt dòng ngay sau dấu gạch nối. Thế là NĐ nằm một dòng, CP rớt xuống dòng dưới.",
+   "Nghị định 30: ký hiệu viết liền, gạch nối không cách chữ. Bẻ đôi là đọc thành hai mảnh.",
+   "Sửa: bôi đen dấu gạch, vào Insert, Symbol, More Symbols.",
+   "Thẻ Special Characters, chọn Nonbreaking Hyphen, gạch nối không ngắt. Phím tắt ghi ngay bên cạnh.",
+   "Bấm Insert. Cả cụm số hiệu xuống dòng liền một khối.",
+   "Văn bản dài thì Ctrl H, thay cả bài một lần bằng dấu mũ ngã."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
   "ma": "166",
   "ten": "Shift+F3 đổi chữ hoa, bẫy tên cơ quan giữa câu",
   "ngay": "2026-12-07",
@@ -209,90 +264,6 @@ window.BAI_HOC = [
    "Đầu dòng là gạch ngang, không phải dấu cộng. Chữ Lưu phải có dấu hai chấm.",
    "Khoan! Dòng cuối không phải chấm phẩy, mà là dấu chấm.",
    "Sửa xong nè: gọn, đúng, văn thư khỏi gạch."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "146",
-  "ten": "Tập 104: Nhân dân hoa khi đứng riêng, thường trong tên cơ quan",
-  "ngay": "2026-12-01",
-  "video": "7714303406671711494",
-  "tom_tat": "",
-  "loi": [
-   "Chữ nhân dân này anh em viết hoa hay viết thường? Coi chừng sai cả hai!",
-   "Nghị định 30 ghi: Nhân dân, Nhà nước là trường hợp đặc biệt, viết hoa.",
-   "Đứng riêng thì viết hoa. Nhưng nằm trong tên cơ quan thì viết thường: Hội đồng nhân dân, Ủy ban nhân dân.",
-   "Khoan! Danh hiệu Nghệ sĩ Nhân dân thì lại viết hoa.",
-   "Bấm Ctrl H, bấm More, tích Match case để tìm đúng chữ cần sửa. Hết bị trả nha.",
-   "Đố nhanh: nhìn hai dòng này, dòng nào đúng? Gửi cho đồng nghiệp coi ai đúng nha."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "143",
-  "ten": "Tập 103: TM. đứng trước tên tập thể",
-  "ngay": "2026-12-01",
-  "video": "7714095763541806357",
-  "tom_tat": "",
-  "loi": [
-   "Thay mặt mà ghi TM. Chủ tịch là sai rồi anh em!",
-   "Nghị định 30 ghi rõ: ký thay mặt tập thể thì TM. đứng trước tên tập thể hoặc tên cơ quan.",
-   "Q., KT., TL., TUQ. đều đứng trước chức vụ. Riêng TM. đứng trước tên tập thể.",
-   "Khoan! Dòng dưới vẫn ghi chức vụ Chủ tịch. Bôi chữ, bấm Shift F3 tới khi ra in hoa.",
-   "Sửa lại: TM. Ủy ban nhân dân, dòng dưới Chủ tịch. Hết bị trả nha.",
-   "Đố nhanh: thay mặt Hội đồng thi đua thì ghi TM. Chủ tịch Hội đồng hay TM. Hội đồng?"
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "142",
-  "ten": "Tập 102: Dấu HỎA TỐC HẸN GIỜ đã bỏ",
-  "ngay": "2026-11-30",
-  "video": "7713905422020676884",
-  "tom_tat": "",
-  "loi": [
-   "Con dấu Hỏa tốc hẹn giờ, bỏ lâu rồi mà còn đóng hả anh em?",
-   "Thông tư 01 cũ có bốn mức. Nghị định 30 chỉ còn ba: hỏa tốc, thượng khẩn, khẩn.",
-   "Khoan! Đóng mức nào là người ký quyết định, người soạn chỉ đề xuất thôi.",
-   "Dấu khắc sẵn: khung viền đơn, chữ in hoa đậm, Times New Roman cỡ mười ba đến mười bốn.",
-   "Mực đỏ tươi, đóng đúng ô 10b. Hết hẹn giờ nha anh em."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "141",
-  "ten": "Tập 101: Quy định viết tắt QyĐ, TTr, CTr, GUQ, GGT",
-  "ngay": "2026-11-30",
-  "video": "7713716010653650228",
-  "tom_tat": "",
-  "loi": [
-   "Quy định mà ghi QĐ là sai rồi anh em ơi!",
-   "Phụ lục III Nghị định 30 ghi rõ: Quy định viết tắt là Q, y nhỏ, Đ.",
-   "Tờ trình là TTr, không phải TT. Chương trình là CTr, vì CT là Chỉ thị.",
-   "Khoan! Giấy gì cũng phải có chữ G: giấy ủy quyền GUQ, giấy giới thiệu GGT.",
-   "Sửa đúng một chữ y nhỏ là văn bản hết bị trả về.",
-   "Đố nhanh: giấy nghỉ phép viết tắt NP hay GNP? Gửi ngay cho bạn làm văn thư nha."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "140",
-  "ten": "TL. đứng trước chức vụ người đứng đầu (NĐ 30 II.7 b), chạy thật Word 2021",
-  "ngay": "2026-11-29",
-  "video": "7713563634240146694",
-  "tom_tat": "",
-  "loi": [
-   "Trưởng phòng ký thừa lệnh mà ghi TL. Trưởng phòng là sai rồi anh em!",
-   "Ai ký thì ghi chức người đó, nhiều người nghĩ vậy cho gọn.",
-   "Nghị định 30 nói gọn: TL. đứng trước chức vụ của người đứng đầu cơ quan.",
-   "Khoan! Phải ghi hai dòng: trên là TL. Giám đốc, dưới mới là chức của người ký.",
-   "Sửa: TL. Giám đốc, dòng dưới Trưởng phòng, rồi họ tên.",
-   "Follow kênh, mỗi ngày một lỗi văn bản nha."
   ],
   "ghim": "",
   "tep": null
