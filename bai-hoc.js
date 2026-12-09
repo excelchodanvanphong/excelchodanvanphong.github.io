@@ -1,6 +1,44 @@
 /* Sinh tự động bằng dong_bo_web.py bai-hoc, không sửa tay. */
 window.BAI_HOC = [
  {
+  "ma": "171",
+  "ten": "Câu kết biên bản: đã đọc cho các bên cùng nghe, thống nhất",
+  "ngay": "2026-12-09",
+  "video": "7717072756134661428",
+  "tom_tat": "",
+  "loi": [
+   "Gõ ba chữ này, câu kết biên bản tự hiện ra!",
+   "Thiếu câu này, hôm sau có người chối: tôi đâu có được nghe đọc lại!",
+   "Cài một lần thôi. Vào File, Options, Proofing, mở AutoCorrect.",
+   "Ô trái gõ kbb, ô phải dán câu kết, bấm Add, OK.",
+   "Từ nay gõ kbb, bấm dấu cách, ra nguyên câu.",
+   "Khoan! Mẫu biên bản của Nghị định 30 chỉ có dòng giờ, không bắt buộc câu này.",
+   "Nhưng nhiều bên cùng ký thì nên có câu này. Mà đã viết vô là phải đọc thật nha.",
+   "Ai chưa đồng ý thì thêm ý kiến của họ vô. Không viết đại chữ thống nhất.",
+   "Đoạn kết đủ là đây: giờ, đã đọc, thống nhất, số bản."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "170",
+  "ten": "Thứ tự căn cứ: thẩm quyền trước, nội dung sau, hiệu lực cao đứng trên",
+  "ngay": "2026-12-08",
+  "video": "7716879309356551445",
+  "tom_tat": "",
+  "loi": [
+   "Khỏi cắt dán! Bấm ba phím, căn cứ tự nhảy đúng chỗ!",
+   "Căn cứ gõ lộn xộn: Nghị định nằm trên Luật, Theo đề nghị chen vô giữa.",
+   "Nghị định 30 nêu hai nhóm: văn bản về thẩm quyền, và văn bản về nội dung.",
+   "Không ghi thứ tự, nhưng cách hay dùng là: thẩm quyền trước, nội dung sau; Luật trên, Nghị định dưới.",
+   "Khoan! Luật 2025 đứng trên Luật 2024? Đúng, vì nó là căn cứ thẩm quyền.",
+   "Xếp nè: đặt con trỏ vô dòng cần dời, giữ Alt với Shift, bấm mũi tên lên.",
+   "Dời nốt Luật Lưu trữ. Theo đề nghị nằm cuối, khép bằng dấu chấm. Xong!"
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
   "ma": "169",
   "ten": "Gom dấu phẩy, chấm phẩy: thành phần họp, Kính gửi, căn cứ, Nơi nhận, địa danh",
   "ngay": "2026-12-08",
