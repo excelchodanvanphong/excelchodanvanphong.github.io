@@ -1,6 +1,95 @@
 /* Sinh tự động bằng dong_bo_web.py bai-hoc, không sửa tay. */
 window.BAI_HOC = [
  {
+  "ma": "191",
+  "ten": "Gom 5 lỗi tờ trình: Tiêu ngữ, TTr, ngày 05, Sở Nội vụ, họ tên người ký",
+  "ngay": "2026-12-14",
+  "video": "7718910282420227349",
+  "tom_tat": "",
+  "loi": [
+   "Tờ trình bị trả lại, soát hoài không biết sai chỗ nào.",
+   "Một: Tiêu ngữ, dấu gạch nối phải có khoảng cách hai bên.",
+   "Hai: tờ trình viết tắt là TTr, không phải TT.",
+   "Ba: ngày nhỏ hơn 10 phải thêm số 0 phía trước.",
+   "Bốn: Sở Nội vụ, chữ vụ viết thường.",
+   "Năm: họ tên người ký viết in thường, đậm, không in hoa hết.",
+   "Sửa đủ năm chỗ là đây. Anh em chụp lại mà soát trước khi trình."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "190",
+  "ten": "Số thứ tự trong bảng Word tự chạy: Home > Numbering, bỏ dấu chấm",
+  "ngay": "2026-12-13",
+  "video": "7718559166717086996",
+  "tom_tat": "",
+  "loi": [
+   "Bảng thêm một dòng là phải đánh lại số thứ tự từ đầu.",
+   "Đây là cách để số tự nhảy.",
+   "Đầu tiên, xóa hết số cũ, rồi bôi đen cột số thứ tự.",
+   "Vô thẻ Home, bấm nút Numbering.",
+   "Từ giờ xóa bớt hay chèn thêm dòng, số cũng tự chạy lại.",
+   "Khoan! Muốn bỏ dấu chấm thì bấm mũi tên cạnh nút đó, chọn Define New Number Format, xóa dấu chấm đi."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "186",
+  "ten": "Ctrl+H Format Font Not Italic: 10 chỗ còn 6, căn cứ nghiêng giữ nguyên (NĐ 30 PL I II.6 a), Word 2021 chạy thật",
+  "ngay": "2026-12-13",
+  "video": "7718737909624343829",
+  "tom_tat": "",
+  "loi": [
+   "Đổi năm cả kế hoạch, căn cứ vẫn giữ nguyên, anh em!",
+   "Cuối năm chép kế hoạch cũ, bấm Ctrl H đổi 2026 thành 2027. Word đổi luôn mười chỗ.",
+   "Bốn chỗ nằm trong căn cứ. Nghị quyết số 15 năm 2026 thành văn bản không có thật.",
+   "Căn cứ phải ghi đúng ngày ban hành. Nghị định 30 còn cho sẵn một dấu hiệu: căn cứ in nghiêng.",
+   "Bấm Ctrl H, gõ năm cũ, năm mới. Bấm More, rồi Format, chọn Font.",
+   "Khoan! Ô Font style chọn Not Italic, tức là chỉ thay chữ không nghiêng. Bấm Replace All.",
+   "Word báo đổi sáu chỗ. Căn cứ in nghiêng vẫn giữ năm 2026."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "188",
+  "ten": "Bảng nhảy qua trang sau: bỏ Keep with next, Repeat Header Rows",
+  "ngay": "2026-12-12",
+  "video": "7718372504485645588",
+  "tom_tat": "",
+  "loi": [
+   "Bảng bị nhảy sang trang sau, nhấn xóa hoài nhưng vẫn không lên.",
+   "Đây là cách xử lý đơn giản.",
+   "Đầu tiên, bôi đen cả bảng, bấm chuột phải, chọn Paragraph.",
+   "Qua thẻ Line and Page Breaks, bỏ dấu tích ở Keep with next, rồi bấm OK.",
+   "Bảng chạy về lấp đầy chỗ trống, còn mấy dòng qua trang sau.",
+   "Khoan! Trang sau mất tiêu đề cột rồi. Bấm vô dòng đầu bảng, Layout, Repeat Header Rows."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "184",
+  "ten": "V/v, căn cứ đứng, dòng cuối chấm phẩy, Điều 1:",
+  "ngay": "2026-12-12",
+  "video": "7718267985458154772",
+  "tom_tat": "",
+  "loi": [
+   "Quyết định khen thưởng sai 4 chỗ, anh em thấy mấy?",
+   "Cuối năm, quyết định khen thưởng ra liên tục. Bốn chỗ này sai nhiều nhất.",
+   "Một: V/v chỉ dùng cho công văn. Quyết định ghi trích yếu chữ đậm, không có V/v.",
+   "Hai: căn cứ phải in nghiêng. Bôi đen các dòng căn cứ, bấm Ctrl I.",
+   "Ba: mỗi dòng căn cứ kết thúc bằng chấm phẩy, riêng dòng cuối là dấu chấm.",
+   "Khoan! Chỗ hay sai nhất: Điều 1 không dùng hai chấm. Nghị định 30 ghi rõ: sau số là dấu chấm, chữ đậm.",
+   "Bốn: sửa hai chấm thành dấu chấm, bôi đen chữ Điều 1, bấm Ctrl B.",
+   "Đủ bốn chỗ là đây. Anh em chụp lại để soát quyết định của mình."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
   "ma": "181",
   "ten": "Ctrl+Alt+1/2, References > Table of Contents, Update Table; Heading về Times New Roman đen",
   "ngay": "2026-12-12",
@@ -186,77 +275,6 @@ window.BAI_HOC = [
    "Nghị định ghi rõ từng dấu như vầy.",
    "Riêng sau địa danh, và sau chữ VT ở dòng Lưu, là dấu phẩy.",
    "Đủ bộ đây. Anh em chụp lại, lần sau nhìn là gõ."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "168",
-  "ten": "Chữ ký đẩy bằng dấu cách lệch khi đổi cỡ Nơi nhận; bảng ẩn viền",
-  "ngay": "2026-12-07",
-  "video": "7716519205054483732",
-  "tom_tat": "",
-  "loi": [
-   "Đẩy chữ ký sang phải bằng dấu cách, đổi cỡ chữ Nơi nhận là trôi lệch hết!",
-   "Lúc toàn cỡ 14 thì thẳng. Bật nút hiện ký tự mới thấy, cả dãy dấu cách.",
-   "Mà Nghị định 30 bắt Nơi nhận cỡ 12, danh sách cỡ 11. Đổi cỡ là mỗi dòng co một kiểu.",
-   "Cách chuẩn: Insert, Table, bảng một dòng hai cột.",
-   "Cột trái để Nơi nhận, cột phải chức vụ, họ tên, canh giữa.",
-   "Vào thẻ Table Design, bấm Borders, chọn No Border là xong.",
-   "Viền ẩn đi, đổi cỡ thoải mái, chữ ký vẫn đứng yên."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "167",
-  "ten": "Số hiệu 30/2020/NĐ-CP bị bẻ đôi: Nonbreaking Hyphen, Replace ^~",
-  "ngay": "2026-12-07",
-  "video": "7716410078018030868",
-  "tom_tat": "",
-  "loi": [
-   "Số hiệu Nghị định bị bẻ đôi thế này, sếp gạch ngay!",
-   "Word được ngắt dòng ngay sau dấu gạch nối. Thế là NĐ nằm một dòng, CP rớt xuống dòng dưới.",
-   "Nghị định 30: ký hiệu viết liền, gạch nối không cách chữ. Bẻ đôi là đọc thành hai mảnh.",
-   "Sửa: bôi đen dấu gạch, vào Insert, Symbol, More Symbols.",
-   "Thẻ Special Characters, chọn Nonbreaking Hyphen, gạch nối không ngắt. Phím tắt ghi ngay bên cạnh.",
-   "Bấm Insert. Cả cụm số hiệu xuống dòng liền một khối.",
-   "Văn bản dài thì Ctrl H, thay cả bài một lần bằng dấu mũ ngã."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "166",
-  "ten": "Shift+F3 đổi chữ hoa, bẫy tên cơ quan giữa câu",
-  "ngay": "2026-12-07",
-  "video": "7716312543182048532",
-  "tom_tat": "",
-  "loi": [
-   "Quên bật Caps Lock, tên văn bản ra chữ thường? Đừng xoá gõ lại!",
-   "Bôi đen, bấm Shift F3. Lần một hoa đầu chữ, lần hai in hoa hết.",
-   "Nghị định 30: tên loại văn bản in hoa, đứng, đậm. Hai lần bấm là đúng chuẩn.",
-   "Nhưng khoan! Tên cơ quan giữa câu mà bấm phím này, ra Ủy Ban Nhân Dân Tỉnh, hoa hết mọi chữ.",
-   "Phụ lục II chỉ cho viết hoa chữ đầu của cụm chỉ loại cơ quan.",
-   "Cách đúng: chỉ bôi đen chữ cái đầu, bấm Shift F3 một lần. Xong!",
-   "Laptop không ăn phím F3 thì bấm thêm Fn, hoặc vào Home, nút Aa, chọn UPPERCASE."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "145",
-  "ten": "Tập 105: Viết hoa tên ngày lễ, đếm 4 chữ hoa sai",
-  "ngay": "2026-12-06",
-  "video": "7715947927516220693",
-  "tom_tat": "",
-  "loi": [
-   "Câu chào mừng này sai bốn chữ hoa, anh em đếm ra mấy chữ?",
-   "Dừng lại đếm thử đi. Đáp án: bốn chỗ!",
-   "Nghị định 30 ghi: tên ngày lễ chỉ viết hoa chữ đầu của tên gọi.",
-   "Chữ ngày viết thường. Quốc khánh thì khánh thường. Phụ nữ Việt Nam thì nữ thường.",
-   "Khoan! Mẫu trong Nghị định ghi ngày lễ bằng gạch nối: hai gạch chín, một gạch năm.",
-   "Sửa xong nè: chữ ngày viết thường, chỉ hoa chữ đầu tên ngày lễ."
   ],
   "ghim": "",
   "tep": null
