@@ -1,6 +1,24 @@
 /* Sinh tự động bằng dong_bo_web.py bai-hoc, không sửa tay. */
 window.BAI_HOC = [
  {
+  "ma": "193",
+  "ten": "Dòng chấm bằng Tab leader: Paragraph > Tabs, Right, kiểu 2",
+  "ngay": "2026-12-15",
+  "video": "7719289219356691764",
+  "tom_tat": "",
+  "loi": [
+   "Dòng chấm trong phiếu, gõ hoài vẫn dòng dài dòng ngắn.",
+   "Đây là cách cho nó thẳng một hàng.",
+   "Đầu tiên, xóa hết dấu chấm, rồi bôi đen các dòng đó.",
+   "Bấm chuột phải, chọn Paragraph, bấm nút Tabs ở góc dưới.",
+   "Gõ vị trí bằng bề ngang dòng chữ, chọn Right, kiểu số 2, bấm OK.",
+   "Về cuối mỗi dòng, nhấn Tab, dòng chấm tự chạy ra thẳng tắp.",
+   "Khoan! Điền chữ vô trước dòng chấm, nó tự co lại, không rớt hàng."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
   "ma": "191",
   "ten": "Gom 5 lỗi tờ trình: Tiêu ngữ, TTr, ngày 05, Sở Nội vụ, họ tên người ký",
   "ngay": "2026-12-14",
@@ -14,6 +32,24 @@ window.BAI_HOC = [
    "Bốn: Sở Nội vụ, chữ vụ viết thường.",
    "Năm: họ tên người ký viết in thường, đậm, không in hoa hết.",
    "Sửa đủ năm chỗ là đây. Anh em chụp lại mà soát trước khi trình."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "189",
+  "ten": "Trang trắng thừa sau bảng cuối văn bản: Ctrl+D, cỡ chữ 1",
+  "ngay": "2026-12-14",
+  "video": "7719106336893455637",
+  "tom_tat": "",
+  "loi": [
+   "Cuối văn bản thừa một trang trắng, nhấn xóa hoài vẫn không mất.",
+   "Đây là cách xử lý đơn giản.",
+   "Đầu tiên, bấm chuột vô trang trắng, rồi nhấn Ctrl D.",
+   "Ở ô cỡ chữ, gõ số 1, rồi bấm OK.",
+   "Trang trắng mất liền, văn bản còn đúng một trang.",
+   "Tại sau bảng, Word luôn giữ một dòng trống. Dòng đó rớt qua trang mới.",
+   "Khoan! Vẫn còn trang trắng thì thu hàng cuối của bảng lại một chút."
   ],
   "ghim": "",
   "tep": null
@@ -238,43 +274,6 @@ window.BAI_HOC = [
    "Nhưng nhiều bên cùng ký thì nên có câu này. Mà đã viết vô là phải đọc thật nha.",
    "Ai chưa đồng ý thì thêm ý kiến của họ vô. Không viết đại chữ thống nhất.",
    "Đoạn kết đủ là đây: giờ, đã đọc, thống nhất, số bản."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "170",
-  "ten": "Thứ tự căn cứ: thẩm quyền trước, nội dung sau, hiệu lực cao đứng trên",
-  "ngay": "2026-12-08",
-  "video": "7716879309356551445",
-  "tom_tat": "",
-  "loi": [
-   "Khỏi cắt dán! Bấm ba phím, căn cứ tự nhảy đúng chỗ!",
-   "Căn cứ gõ lộn xộn: Nghị định nằm trên Luật, Theo đề nghị chen vô giữa.",
-   "Nghị định 30 nêu hai nhóm: văn bản về thẩm quyền, và văn bản về nội dung.",
-   "Không ghi thứ tự, nhưng cách hay dùng là: thẩm quyền trước, nội dung sau; Luật trên, Nghị định dưới.",
-   "Khoan! Luật 2025 đứng trên Luật 2024? Đúng, vì nó là căn cứ thẩm quyền.",
-   "Xếp nè: đặt con trỏ vô dòng cần dời, giữ Alt với Shift, bấm mũi tên lên.",
-   "Dời nốt Luật Lưu trữ. Theo đề nghị nằm cuối, khép bằng dấu chấm. Xong!"
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "169",
-  "ten": "Gom dấu phẩy, chấm phẩy: thành phần họp, Kính gửi, căn cứ, Nơi nhận, địa danh",
-  "ngay": "2026-12-08",
-  "video": "7716683789866388757",
-  "tom_tat": "",
-  "loi": [
-   "Đổi đúng một dấu, bốn người còn lại hai!",
-   "Giấy mời gõ toàn dấu phẩy: tên, phẩy, chức vụ, phẩy, rồi tới người kế. Đếm lộn là phải.",
-   "Nhớ gọn vầy: trong mỗi người đã có dấu phẩy, thì giữa hai người đặt chấm phẩy.",
-   "Khoan! Có chỗ Nghị định 30 định sẵn dấu, khỏi đoán. Kính gửi nhiều nơi: cuối dòng chấm phẩy.",
-   "Căn cứ, Nơi nhận cũng vậy. Dòng cuối cùng mới chấm.",
-   "Nghị định ghi rõ từng dấu như vầy.",
-   "Riêng sau địa danh, và sau chữ VT ở dòng Lưu, là dấu phẩy.",
-   "Đủ bộ đây. Anh em chụp lại, lần sau nhìn là gõ."
   ],
   "ghim": "",
   "tep": null
