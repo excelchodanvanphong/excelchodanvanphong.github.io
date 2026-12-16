@@ -1,6 +1,44 @@
 /* Sinh tự động bằng dong_bo_web.py bai-hoc, không sửa tay. */
 window.BAI_HOC = [
  {
+  "ma": "195",
+  "ten": "Keep with next ở đoạn cuối; Allow row to break across pages",
+  "ngay": "2026-12-16",
+  "video": "7719666235641810197",
+  "tom_tat": "",
+  "loi": [
+   "Chữ ký rớt một mình qua trang sau, nhấn xóa cũng không lên.",
+   "Đây là cách kéo đoạn cuối đi theo nó.",
+   "Đầu tiên, bôi đen đoạn cuối, bấm chuột phải, chọn Paragraph.",
+   "Qua thẻ Line and Page Breaks, tích vô Keep with next, rồi bấm OK.",
+   "Đoạn cuối chạy qua, nằm chung trang với chữ ký.",
+   "Tại Keep with next là giữ đoạn này dính liền với phần kế tiếp.",
+   "Khoan! Chức vụ trang trước, tên trang sau? Bấm vô bảng chữ ký, Layout, Properties, thẻ Row.",
+   "Bỏ dấu tích đầu tiên trong mục Options là chức vụ và tên về chung."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "194",
+  "ten": "Gom 5 lỗi thông báo đầu năm: số 03, ngày 05 tháng 01, đổi năm, bỏ V/v, dòng Lưu; tháng 3 không thêm số 0",
+  "ngay": "2026-12-15",
+  "video": "7719506583671098630",
+  "tom_tat": "",
+  "loi": [
+   "Thông báo đầu năm chép lại mẫu cũ, sai tới năm chỗ.",
+   "Một: số văn bản nhỏ hơn 10 phải thêm số 0 phía trước.",
+   "Hai: ngày 5 tháng 1 phải ghi là ngày 05 tháng 01.",
+   "Ba: sang năm mới rồi mà còn để năm 2026.",
+   "Bốn: thông báo có tên loại rồi thì không ghi V/v.",
+   "Năm: sau chữ Lưu có dấu hai chấm, rồi VT, tên bộ phận soạn, dấu chấm.",
+   "Sửa đủ năm chỗ là đây. Anh em chụp lại mà soát.",
+   "Khoan! Chỉ tháng 1, tháng 2 mới thêm số 0. Tháng 3 thì để nguyên."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
   "ma": "193",
   "ten": "Dòng chấm bằng Tab leader: Paragraph > Tabs, Right, kiểu 2",
   "ngay": "2026-12-15",
@@ -235,45 +273,6 @@ window.BAI_HOC = [
    "Khoan! Nhiều người tưởng in hoa mới trang trọng. Nghị định ghi: in thường, đậm.",
    "Sáu: dòng Lưu có hai chấm, VT, phẩy, đơn vị soạn, cuối cùng dấu chấm.",
    "Sửa đủ sáu chỗ là đây. Anh em chụp màn hình lại mà soát."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "172",
-  "ten": "Câu kết: nếu có vướng mắc, kịp thời phản ánh về... để được hướng dẫn",
-  "ngay": "2026-12-09",
-  "video": "7717255214851460373",
-  "tom_tat": "",
-  "loi": [
-   "Công văn thiếu dòng này là bị gọi hỏi hoài!",
-   "Đề nghị các đơn vị thực hiện, hết! Bên dưới kẹt, biết hỏi ai?",
-   "Thêm một câu: Trong quá trình thực hiện, nếu có vướng mắc, kịp thời phản ánh về Sở B để được hướng dẫn.",
-   "Khoan! Sở B có cả chục phòng. Ghi thêm tên phòng phụ trách, người ta gọi một lần là trúng.",
-   "Nghị định 30 không bắt buộc câu này. Nhưng hết nội dung, mẫu có dấu chấm, gạch chéo, chấm.",
-   "Cũng đừng dán câu này vô giấy mời họp. Có ai thực hiện gì đâu mà vướng mắc!",
-   "Câu đủ là đây. Anh em chụp lại, lần sau chỉ thay tên cơ quan.",
-   "Lưu câu này lại, rồi gửi cho người hay soạn công văn nha!"
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "171",
-  "ten": "Câu kết biên bản: đã đọc cho các bên cùng nghe, thống nhất",
-  "ngay": "2026-12-09",
-  "video": "7717072756134661428",
-  "tom_tat": "",
-  "loi": [
-   "Gõ ba chữ này, câu kết biên bản tự hiện ra!",
-   "Thiếu câu này, hôm sau có người chối: tôi đâu có được nghe đọc lại!",
-   "Cài một lần thôi. Vào File, Options, Proofing, mở AutoCorrect.",
-   "Ô trái gõ kbb, ô phải dán câu kết, bấm Add, OK.",
-   "Từ nay gõ kbb, bấm dấu cách, ra nguyên câu.",
-   "Khoan! Mẫu biên bản của Nghị định 30 chỉ có dòng giờ, không bắt buộc câu này.",
-   "Nhưng nhiều bên cùng ký thì nên có câu này. Mà đã viết vô là phải đọc thật nha.",
-   "Ai chưa đồng ý thì thêm ý kiến của họ vô. Không viết đại chữ thống nhất.",
-   "Đoạn kết đủ là đây: giờ, đã đọc, thống nhất, số bản."
   ],
   "ghim": "",
   "tep": null
