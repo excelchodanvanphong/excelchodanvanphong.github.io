@@ -1,6 +1,24 @@
 /* Sinh tự động bằng dong_bo_web.py bai-hoc, không sửa tay. */
 window.BAI_HOC = [
  {
+  "ma": "197",
+  "ten": "Mã 2610, 2611, 260E, 2709 + Alt+X ra ký hiệu",
+  "ngay": "2026-12-17",
+  "video": "7720027420358610196",
+  "tom_tat": "",
+  "loi": [
+   "Cần ô vuông, gõ 2610, nhấn Alt X.",
+   "Không cần mở Symbol ra tìm từng cái.",
+   "Đầu tiên, đặt con trỏ ngay chỗ cần ô vuông, gõ 2610.",
+   "Nhấn Alt X, bốn con số biến thành ô vuông liền.",
+   "Muốn ô có sẵn dấu tích thì gõ 2611, cũng nhấn Alt X.",
+   "Cái điện thoại gõ 260E, lá thư gõ 2709.",
+   "Khoan! Gõ mã dính sau con số là nó ra chữ lạ. Gõ dấu cách trước đã."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
   "ma": "195",
   "ten": "Keep with next ở đoạn cuối; Allow row to break across pages",
   "ngay": "2026-12-16",
@@ -235,44 +253,6 @@ window.BAI_HOC = [
    "Ba: tên loại viết in hoa, đậm, canh giữa: GIẤY MỜI.",
    "Bốn: trích yếu đặt ngay dưới, in đậm, có đường kẻ ngắn bên dưới.",
    "Sửa đủ bốn chỗ là đây. Anh em chụp màn hình lại mà soát."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "178",
-  "ten": "Viện dẫn lần sau chỉ ghi tên loại, số ký hiệu (NĐ 30 PL I II.6 b); Ctrl+H trong vùng bôi đen, 13 dòng còn 10",
-  "ngay": "2026-12-10",
-  "video": "7717624099085798677",
-  "tom_tat": "",
-  "loi": [
-   "Báo cáo chép tên văn bản 4 lần, 3 lần là thừa!",
-   "Báo cáo cứ nhắc Nghị định là chép nguyên: số, ngày, cơ quan, trích yếu. Đọc mỏi mắt.",
-   "Nghị định 30 cho ghi gọn: lần đầu ghi đủ, lần sau chỉ tên loại và số, ký hiệu.",
-   "Bôi đen từ lần thứ hai trở xuống, rồi bấm Ctrl H.",
-   "Ô trên dán đoạn ngày, cơ quan, trích yếu. Ô dưới để trống, bấm Replace All.",
-   "Khoan! Quên bôi đen là Word thay luôn lần đầu, mất cả ngày ban hành.",
-   "Bôi đen đúng thì còn một lần ghi đủ, ba lần sau gọn. Báo cáo bớt ba dòng."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "177",
-  "ten": "Gom 6 lỗi công văn: Tiêu ngữ, ký hiệu CV, ngày 05, Kính gửi một nơi, họ tên người ký, dòng Lưu",
-  "ngay": "2026-12-10",
-  "video": "7717440822504852756",
-  "tom_tat": "",
-  "loi": [
-   "Công văn này bị trả vì 6 chỗ, anh em thấy mấy?",
-   "Một: Tiêu ngữ dùng gạch nối ngắn, có cách chữ. Đừng dùng gạch dài.",
-   "Hai: công văn không có chữ CV. Ký hiệu là tên cơ quan, rồi tới đơn vị soạn.",
-   "Ba: ngày nhỏ hơn 10 phải thêm số 0 phía trước: ngày 05.",
-   "Bốn: gửi một nơi thì Kính gửi và tên nơi nhận nằm chung một dòng.",
-   "Năm: họ tên người ký gõ in hoa toàn bộ là sai.",
-   "Khoan! Nhiều người tưởng in hoa mới trang trọng. Nghị định ghi: in thường, đậm.",
-   "Sáu: dòng Lưu có hai chấm, VT, phẩy, đơn vị soạn, cuối cùng dấu chấm.",
-   "Sửa đủ sáu chỗ là đây. Anh em chụp màn hình lại mà soát."
   ],
   "ghim": "",
   "tep": null
