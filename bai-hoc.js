@@ -203,61 +203,6 @@ window.BAI_HOC = [
   "tep": null
  },
  {
-  "ma": "183",
-  "ten": "Gạch nối, chữ hoa, đường kẻ tiêu ngữ, ngày 05, chữ nghiêng",
-  "ngay": "2026-12-11",
-  "video": "7718037326387105045",
-  "tom_tat": "",
-  "loi": [
-   "Báo cáo thành tích sai 5 chỗ, anh em thấy mấy?",
-   "Cuối năm làm hồ sơ thi đua, ai cũng gõ lại phần đầu. Hai dòng này sai nhiều nhất.",
-   "Một: gạch nối trong tiêu ngữ phải cách chữ hai bên.",
-   "Hai: chỉ viết hoa chữ đầu mỗi cụm. Hạnh phúc, chữ p viết thường.",
-   "Khoan! Nghị định 30 còn bắt kẻ một đường dưới tiêu ngữ, dài bằng dòng chữ.",
-   "Ba: vào Insert, Shapes, chọn đường thẳng, giữ Shift rồi kéo dài bằng dòng chữ.",
-   "Bốn: ngày nhỏ hơn 10 phải thêm số 0 phía trước: ngày 05.",
-   "Năm: bôi đen dòng ngày tháng, bấm Ctrl I cho chữ nghiêng.",
-   "Đủ năm chỗ là đây. Anh em chụp màn hình lại mà soát."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "180",
-  "ten": "Bảng rộng hơn vùng chữ, AutoFit Window co vừa lề",
-  "ngay": "2026-12-11",
-  "video": "7718006028683529493",
-  "tom_tat": "",
-  "loi": [
-   "Bảng lòi ra ngoài lề, in ra là mất cột Ghi chú!",
-   "Báo cáo có bảng bảy cột. Cột Ghi chú nằm hẳn ngoài mép giấy.",
-   "Khoan! Nghị định 30 định lề phải 15 đến 20 mi li mét, bảng lố ra là sai lề.",
-   "Bấm vào bảng, vào thẻ Layout cạnh Table Design, bấm AutoFit, chọn AutoFit Window.",
-   "Bảy cột co vừa trong lề, cột Ghi chú về lại trang, chữ tự xuống dòng."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "179",
-  "ten": "Giấy mời soạn từ mẫu công văn: ký hiệu GM, bỏ V/v, tên loại in hoa, trích yếu + đường kẻ",
-  "ngay": "2026-12-11",
-  "video": "7717804591164820757",
-  "tom_tat": "",
-  "loi": [
-   "Giấy mời có V/v là sai, anh em thấy mấy lỗi?",
-   "Lấy mẫu công văn sửa thành giấy mời, nên dính nguyên bộ lỗi của công văn.",
-   "Một: giấy mời có tên loại, nên ký hiệu phải có GM đứng đầu.",
-   "Hai: bỏ dòng V/v. Chữ V/v chỉ dành cho công văn.",
-   "Khoan! Nghị định 30 ghi rõ: sau chữ V/v là trích yếu của công văn.",
-   "Ba: tên loại viết in hoa, đậm, canh giữa: GIẤY MỜI.",
-   "Bốn: trích yếu đặt ngay dưới, in đậm, có đường kẻ ngắn bên dưới.",
-   "Sửa đủ bốn chỗ là đây. Anh em chụp màn hình lại mà soát."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
   "ma": "56",
   "ten": "Thuế lương 2026: 5 bậc so với 7 bậc, công thức Excel một bảng mốc",
   "ngay": "2026-11-09",
