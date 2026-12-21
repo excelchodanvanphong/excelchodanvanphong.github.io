@@ -1,6 +1,114 @@
 /* Sinh tự động bằng dong_bo_web.py bai-hoc, không sửa tay. */
 window.BAI_HOC = [
  {
+  "ma": "200",
+  "ten": "Table Properties > Row: Exactly đổi thành At least; chữ đè nhau thì Ctrl + 1",
+  "ngay": "2026-12-21",
+  "video": "7721510026728295701",
+  "tom_tat": "",
+  "loi": [
+   "Trong Word, khi gõ chữ vô bảng, bị che mất một nửa.",
+   "Đây là cách xử lý đơn giản.",
+   "Đầu tiên, bôi đen cả bảng, bấm chuột phải, chọn Table Properties.",
+   "Qua thẻ Row, đổi chữ Exactly thành At least, rồi bấm OK.",
+   "Hàng tự cao lên theo chữ, hiện đủ hết.",
+   "Tại Exactly khóa cứng chiều cao hàng, chữ dài hơn là bị cắt.",
+   "Khoan! Chữ đè lên nhau là do giãn dòng. Bôi đen, nhấn Ctrl 1 là hết."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "202",
+  "ten": "BB, bỏ dòng địa danh ngày tháng, bỏ V/v, giờ kết thúc, thư ký ký bên trái",
+  "ngay": "2026-12-20",
+  "video": "7721166011747028245",
+  "tom_tat": "",
+  "loi": [
+   "Biên bản họp bị trả lại, soát hoài không biết sai chỗ nào.",
+   "Một: biên bản viết tắt là BB, không phải BBH.",
+   "Hai: mẫu biên bản không có dòng địa danh, ngày tháng ở đây.",
+   "Ba: có chữ biên bản rồi thì ghi thẳng tên cuộc họp, bỏ V/v.",
+   "Bốn: câu cuối phải ghi rõ họp xong lúc mấy giờ, ngày nào.",
+   "Năm: thư ký ký bên trái, chủ tọa ký bên phải.",
+   "Sửa đủ năm chỗ là đây. Anh em chụp lại mà soát."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "203",
+  "ten": "Trích yếu in thường, Kính gửi, 1., a), KT.",
+  "ngay": "2026-12-19",
+  "video": "7720791555811953941",
+  "tom_tat": "",
+  "loi": [
+   "Báo cáo tổng kết năm bị trả lại, sai tới năm chỗ.",
+   "Một: tên báo cáo viết in thường, đậm, không in hoa hết.",
+   "Hai: báo cáo gửi cấp trên thì phải có dòng Kính gửi.",
+   "Ba: sau số 1 là dấu chấm, không phải gạch chéo.",
+   "Bốn: sau chữ a, chữ b là dấu đóng ngoặc.",
+   "Năm: phó giám đốc ký thay, sau chữ KT phải có dấu chấm.",
+   "Sửa đủ năm chỗ là đây. Anh em chụp lại mà soát."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "201",
+  "ten": "Alt + Shift + mũi tên lên, xuống; nhiều hàng thì bôi đen",
+  "ngay": "2026-12-19",
+  "video": "7720953524980288788",
+  "tom_tat": "",
+  "loi": [
+   "Trong Word, đổi chỗ hàng trong bảng, khỏi cần cắt dán.",
+   "Đầu tiên, bấm chuột vô hàng cần dời, ô nào cũng được.",
+   "Giữ Alt với Shift, bấm mũi tên lên. Mỗi lần bấm, hàng leo một bậc.",
+   "Cột số thứ tự đánh tự động thì số cũng tự xếp lại.",
+   "Muốn kéo xuống thì bấm mũi tên xuống.",
+   "Dời hai, ba hàng liền nhau thì bôi đen hết rồi bấm.",
+   "Khoan! Bấm lố tay, hàng leo lên trên tiêu đề luôn. Bấm mũi tên xuống là về."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "199",
+  "ten": "In Excel rớt cột: Ctrl+P Fit All Columns, Print Titles",
+  "ngay": "2026-12-18",
+  "video": "7720590743798107413",
+  "tom_tat": "",
+  "loi": [
+   "Trong Excel, khi in bị rớt cột sang trang khác.",
+   "Đây là cách xử lý đơn giản.",
+   "Đầu tiên, nhấn Ctrl P, nhìn xuống ô cuối cùng bên trái.",
+   "Bấm vô đó, chọn dòng thứ ba, Fit All Columns.",
+   "Cả năm cột nằm gọn một tờ, còn đủ chỗ ký.",
+   "Khoan! Danh sách dài, tờ sau mất dòng tiêu đề. Vô Page Layout, bấm Print Titles.",
+   "Ở ô Rows to repeat, bấm chọn dòng tiêu đề, rồi OK. Tờ nào cũng có."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "198",
+  "ten": "Số thứ tự Excel =ROW()-1, Ctrl+Enter, Ctrl+D",
+  "ngay": "2026-12-18",
+  "video": "7720416102316133653",
+  "tom_tat": "",
+  "loi": [
+   "Xóa một người, số thứ tự bị hụt, phải gõ lại hết.",
+   "Đây là cách cho nó tự đánh lại.",
+   "Đầu tiên, bôi đen cột số, gõ dấu bằng, ROW, mở ngoặc, đóng ngoặc, trừ 1.",
+   "Đừng nhấn Enter, nhấn Ctrl Enter là cả cột ra số.",
+   "ROW là số hàng bên lề trái, trừ một dòng tiêu đề là ra số thứ tự.",
+   "Giờ xóa dòng nào, số cũng tự dồn lại.",
+   "Khoan! Chèn thêm dòng thì ô số bị trống. Bấm vô ô đó, nhấn Ctrl D."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
   "ma": "197",
   "ten": "Mã 2610, 2611, 260E, 2709 + Alt+X ra ký hiệu",
   "ngay": "2026-12-17",
@@ -14,6 +122,24 @@ window.BAI_HOC = [
    "Muốn ô có sẵn dấu tích thì gõ 2611, cũng nhấn Alt X.",
    "Cái điện thoại gõ 260E, lá thư gõ 2709.",
    "Khoan! Gõ mã dính sau con số là nó ra chữ lạ. Gõ dấu cách trước đã."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "196",
+  "ten": "Gõ +---+ Enter ra bảng, Tab thêm dòng, Enter đầu ô đầu tiên",
+  "ngay": "2026-12-17",
+  "video": "7720126250840378645",
+  "tom_tat": "",
+  "loi": [
+   "Cần kẻ cái bảng trong Word, gõ dấu cộng với dấu trừ là ra.",
+   "Đầu tiên, gõ một dấu cộng, rồi giữ dấu trừ cho dài bằng cột đầu.",
+   "Gõ thêm dấu cộng là xong một cột. Cột nào rộng thì gõ nhiều dấu trừ.",
+   "Chốt bằng dấu cộng, nhấn Enter, bảng hiện ra liền.",
+   "Điền tới ô cuối, nhấn Tab là có thêm dòng mới.",
+   "Khoan! Bảng nằm sát đầu trang, hết chỗ gõ tiêu đề. Bấm vô đầu ô đầu tiên, nhấn Enter.",
+   "Bảng tự lùi xuống một dòng, gõ tên bảng vô là xong."
   ],
   "ghim": "",
   "tep": null
