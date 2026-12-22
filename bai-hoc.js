@@ -1,6 +1,44 @@
 /* Sinh tự động bằng dong_bo_web.py bai-hoc, không sửa tay. */
 window.BAI_HOC = [
  {
+  "ma": "204",
+  "ten": "gom 5 lỗi văn bản Đảng; Hướng dẫn 05-HD/VPTW ngày 27/5/2026, Phần II mục I",
+  "ngay": "2026-12-22",
+  "video": "7721891380146244885",
+  "tom_tat": "",
+  "loi": [
+   "Báo cáo chi bộ gõ theo mẫu chính quyền, sai tới năm chỗ.",
+   "Một: dưới tên chi bộ là dấu sao, không kẻ gạch ngang.",
+   "Hai: số mười hai, gạch nối, BC, rồi mới gạch chéo, CB.",
+   "Ba: dưới tên báo cáo là năm dấu gạch nối, không kẻ liền.",
+   "Bốn: hết bài chỉ có dấu chấm, bỏ gạch chéo phía sau.",
+   "Năm: thay mặt chi bộ thì ghi T gạch chéo M.",
+   "Sửa đủ năm chỗ là đây. Anh em chụp lại mà soát."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "207",
+  "ten": "mục lục tự động, F9; chạy thật Word 2021",
+  "ngay": "2026-12-21",
+  "video": "7721706383866907924",
+  "tom_tat": "",
+  "loi": [
+   "Sửa báo cáo xong là mục lục sai hết số trang.",
+   "Đây là cách để số trang tự nhảy.",
+   "Đầu tiên, bôi đen tên từng mục, nhấn Ctrl, Alt, số 1.",
+   "Xóa mục lục gõ tay, để con trỏ ngay chỗ đó.",
+   "Vô thẻ References, bấm Table of Contents.",
+   "Chọn dòng Custom, rồi bấm OK, có mục lục mới.",
+   "Sau này sửa báo cáo, bấm vô mục lục, nhấn F9.",
+   "Chọn Update entire table, bấm OK, số trang tự nhảy đúng.",
+   "Khoan! Tên mục hóa xanh thì bấm chuột phải vô Heading 1, chọn Modify, đổi lại chữ đen."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
   "ma": "200",
   "ten": "Table Properties > Row: Exactly đổi thành At least; chữ đè nhau thì Ctrl + 1",
   "ngay": "2026-12-21",
@@ -159,171 +197,6 @@ window.BAI_HOC = [
    "Tại Keep with next là giữ đoạn này dính liền với phần kế tiếp.",
    "Khoan! Chức vụ trang trước, tên trang sau? Bấm vô bảng chữ ký, Layout, Properties, thẻ Row.",
    "Bỏ dấu tích đầu tiên trong mục Options là chức vụ và tên về chung."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "194",
-  "ten": "Gom 5 lỗi thông báo đầu năm: số 03, ngày 05 tháng 01, đổi năm, bỏ V/v, dòng Lưu; tháng 3 không thêm số 0",
-  "ngay": "2026-12-15",
-  "video": "7719506583671098630",
-  "tom_tat": "",
-  "loi": [
-   "Thông báo đầu năm chép lại mẫu cũ, sai tới năm chỗ.",
-   "Một: số văn bản nhỏ hơn 10 phải thêm số 0 phía trước.",
-   "Hai: ngày 5 tháng 1 phải ghi là ngày 05 tháng 01.",
-   "Ba: sang năm mới rồi mà còn để năm 2026.",
-   "Bốn: thông báo có tên loại rồi thì không ghi V/v.",
-   "Năm: sau chữ Lưu có dấu hai chấm, rồi VT, tên bộ phận soạn, dấu chấm.",
-   "Sửa đủ năm chỗ là đây. Anh em chụp lại mà soát.",
-   "Khoan! Chỉ tháng 1, tháng 2 mới thêm số 0. Tháng 3 thì để nguyên."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "193",
-  "ten": "Dòng chấm bằng Tab leader: Paragraph > Tabs, Right, kiểu 2",
-  "ngay": "2026-12-15",
-  "video": "7719289219356691764",
-  "tom_tat": "",
-  "loi": [
-   "Dòng chấm trong phiếu, gõ hoài vẫn dòng dài dòng ngắn.",
-   "Đây là cách cho nó thẳng một hàng.",
-   "Đầu tiên, xóa hết dấu chấm, rồi bôi đen các dòng đó.",
-   "Bấm chuột phải, chọn Paragraph, bấm nút Tabs ở góc dưới.",
-   "Gõ vị trí bằng bề ngang dòng chữ, chọn Right, kiểu số 2, bấm OK.",
-   "Về cuối mỗi dòng, nhấn Tab, dòng chấm tự chạy ra thẳng tắp.",
-   "Khoan! Điền chữ vô trước dòng chấm, nó tự co lại, không rớt hàng."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "191",
-  "ten": "Gom 5 lỗi tờ trình: Tiêu ngữ, TTr, ngày 05, Sở Nội vụ, họ tên người ký",
-  "ngay": "2026-12-14",
-  "video": "7718910282420227349",
-  "tom_tat": "",
-  "loi": [
-   "Tờ trình bị trả lại, soát hoài không biết sai chỗ nào.",
-   "Một: Tiêu ngữ, dấu gạch nối phải có khoảng cách hai bên.",
-   "Hai: tờ trình viết tắt là TTr, không phải TT.",
-   "Ba: ngày nhỏ hơn 10 phải thêm số 0 phía trước.",
-   "Bốn: Sở Nội vụ, chữ vụ viết thường.",
-   "Năm: họ tên người ký viết in thường, đậm, không in hoa hết.",
-   "Sửa đủ năm chỗ là đây. Anh em chụp lại mà soát trước khi trình."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "189",
-  "ten": "Trang trắng thừa sau bảng cuối văn bản: Ctrl+D, cỡ chữ 1",
-  "ngay": "2026-12-14",
-  "video": "7719106336893455637",
-  "tom_tat": "",
-  "loi": [
-   "Cuối văn bản thừa một trang trắng, nhấn xóa hoài vẫn không mất.",
-   "Đây là cách xử lý đơn giản.",
-   "Đầu tiên, bấm chuột vô trang trắng, rồi nhấn Ctrl D.",
-   "Ở ô cỡ chữ, gõ số 1, rồi bấm OK.",
-   "Trang trắng mất liền, văn bản còn đúng một trang.",
-   "Tại sau bảng, Word luôn giữ một dòng trống. Dòng đó rớt qua trang mới.",
-   "Khoan! Vẫn còn trang trắng thì thu hàng cuối của bảng lại một chút."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "190",
-  "ten": "Số thứ tự trong bảng Word tự chạy: Home > Numbering, bỏ dấu chấm",
-  "ngay": "2026-12-13",
-  "video": "7718559166717086996",
-  "tom_tat": "",
-  "loi": [
-   "Bảng thêm một dòng là phải đánh lại số thứ tự từ đầu.",
-   "Đây là cách để số tự nhảy.",
-   "Đầu tiên, xóa hết số cũ, rồi bôi đen cột số thứ tự.",
-   "Vô thẻ Home, bấm nút Numbering.",
-   "Từ giờ xóa bớt hay chèn thêm dòng, số cũng tự chạy lại.",
-   "Khoan! Muốn bỏ dấu chấm thì bấm mũi tên cạnh nút đó, chọn Define New Number Format, xóa dấu chấm đi."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "186",
-  "ten": "Ctrl+H Format Font Not Italic: 10 chỗ còn 6, căn cứ nghiêng giữ nguyên (NĐ 30 PL I II.6 a), Word 2021 chạy thật",
-  "ngay": "2026-12-13",
-  "video": "7718737909624343829",
-  "tom_tat": "",
-  "loi": [
-   "Đổi năm cả kế hoạch, căn cứ vẫn giữ nguyên, anh em!",
-   "Cuối năm chép kế hoạch cũ, bấm Ctrl H đổi 2026 thành 2027. Word đổi luôn mười chỗ.",
-   "Bốn chỗ nằm trong căn cứ. Nghị quyết số 15 năm 2026 thành văn bản không có thật.",
-   "Căn cứ phải ghi đúng ngày ban hành. Nghị định 30 còn cho sẵn một dấu hiệu: căn cứ in nghiêng.",
-   "Bấm Ctrl H, gõ năm cũ, năm mới. Bấm More, rồi Format, chọn Font.",
-   "Khoan! Ô Font style chọn Not Italic, tức là chỉ thay chữ không nghiêng. Bấm Replace All.",
-   "Word báo đổi sáu chỗ. Căn cứ in nghiêng vẫn giữ năm 2026."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "188",
-  "ten": "Bảng nhảy qua trang sau: bỏ Keep with next, Repeat Header Rows",
-  "ngay": "2026-12-12",
-  "video": "7718372504485645588",
-  "tom_tat": "",
-  "loi": [
-   "Bảng bị nhảy sang trang sau, nhấn xóa hoài nhưng vẫn không lên.",
-   "Đây là cách xử lý đơn giản.",
-   "Đầu tiên, bôi đen cả bảng, bấm chuột phải, chọn Paragraph.",
-   "Qua thẻ Line and Page Breaks, bỏ dấu tích ở Keep with next, rồi bấm OK.",
-   "Bảng chạy về lấp đầy chỗ trống, còn mấy dòng qua trang sau.",
-   "Khoan! Trang sau mất tiêu đề cột rồi. Bấm vô dòng đầu bảng, Layout, Repeat Header Rows."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "184",
-  "ten": "V/v, căn cứ đứng, dòng cuối chấm phẩy, Điều 1:",
-  "ngay": "2026-12-12",
-  "video": "7718267985458154772",
-  "tom_tat": "",
-  "loi": [
-   "Quyết định khen thưởng sai 4 chỗ, anh em thấy mấy?",
-   "Cuối năm, quyết định khen thưởng ra liên tục. Bốn chỗ này sai nhiều nhất.",
-   "Một: V/v chỉ dùng cho công văn. Quyết định ghi trích yếu chữ đậm, không có V/v.",
-   "Hai: căn cứ phải in nghiêng. Bôi đen các dòng căn cứ, bấm Ctrl I.",
-   "Ba: mỗi dòng căn cứ kết thúc bằng chấm phẩy, riêng dòng cuối là dấu chấm.",
-   "Khoan! Chỗ hay sai nhất: Điều 1 không dùng hai chấm. Nghị định 30 ghi rõ: sau số là dấu chấm, chữ đậm.",
-   "Bốn: sửa hai chấm thành dấu chấm, bôi đen chữ Điều 1, bấm Ctrl B.",
-   "Đủ bốn chỗ là đây. Anh em chụp lại để soát quyết định của mình."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "181",
-  "ten": "Ctrl+Alt+1/2, References > Table of Contents, Update Table; Heading về Times New Roman đen",
-  "ngay": "2026-12-12",
-  "video": "7718178482395729172",
-  "tom_tat": "",
-  "loi": [
-   "Mục lục báo cáo tự chạy số trang, bốn bước!",
-   "Gõ mục lục bằng tay thì chấm lệch hàng, thêm một đoạn là sai số trang.",
-   "Bước một: bôi đen tên mục lớn, bấm Ctrl Alt 1. Chữ thành Heading 1.",
-   "Bước hai: mục nhỏ cũng bôi đen, bấm Ctrl Alt 2, ra Heading 2.",
-   "Khoan! Heading của Word chữ xanh, phông Calibri. Nghị định 30 quy định Times New Roman, màu đen.",
-   "Vào Styles, chuột phải Heading 1, Modify, đổi Times New Roman, màu đen. Heading 2 y vậy.",
-   "Bước ba: đặt con trỏ dưới chữ Mục lục, vào References, bấm Table of Contents, chọn Custom, bấm OK.",
-   "Mục lục hiện đủ, chấm thẳng hàng, số trang tự điền.",
-   "Bước bốn: sửa báo cáo xong, vào References, bấm Update Table.",
-   "Chọn Update entire table. Số trang tự nhảy lại."
   ],
   "ghim": "",
   "tep": null
