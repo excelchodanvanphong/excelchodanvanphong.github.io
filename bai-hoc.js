@@ -1,6 +1,24 @@
 /* Sinh tự động bằng dong_bo_web.py bai-hoc, không sửa tay. */
 window.BAI_HOC = [
  {
+  "ma": "205",
+  "ten": "gom 5 lỗi khi soạn kế hoạch; NĐ 30 Phụ lục I mục II.3, II.6, II.9",
+  "ngay": "2026-12-23",
+  "video": "7722251124224298261",
+  "tom_tat": "",
+  "loi": [
+   "Kế hoạch năm sau bị trả lại, sai tới năm chỗ.",
+   "Một: số, ký hiệu viết liền, không chừa khoảng trắng.",
+   "Hai: kế hoạch không có dòng Kính gửi.",
+   "Ba: căn cứ phải ghi đủ số, ngày, cơ quan và nội dung.",
+   "Bốn: sau điểm d là điểm đ, không phải điểm e.",
+   "Năm: không có Kính gửi thì Nơi nhận phải ghi rõ tên.",
+   "Sửa đủ năm chỗ là đây. Anh em chụp lại mà soát."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
   "ma": "204",
   "ten": "gom 5 lỗi văn bản Đảng; Hướng dẫn 05-HD/VPTW ngày 27/5/2026, Phần II mục I",
   "ngay": "2026-12-22",
@@ -178,25 +196,6 @@ window.BAI_HOC = [
    "Điền tới ô cuối, nhấn Tab là có thêm dòng mới.",
    "Khoan! Bảng nằm sát đầu trang, hết chỗ gõ tiêu đề. Bấm vô đầu ô đầu tiên, nhấn Enter.",
    "Bảng tự lùi xuống một dòng, gõ tên bảng vô là xong."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "195",
-  "ten": "Keep with next ở đoạn cuối; Allow row to break across pages",
-  "ngay": "2026-12-16",
-  "video": "7719666235641810197",
-  "tom_tat": "",
-  "loi": [
-   "Chữ ký rớt một mình qua trang sau, nhấn xóa cũng không lên.",
-   "Đây là cách kéo đoạn cuối đi theo nó.",
-   "Đầu tiên, bôi đen đoạn cuối, bấm chuột phải, chọn Paragraph.",
-   "Qua thẻ Line and Page Breaks, tích vô Keep with next, rồi bấm OK.",
-   "Đoạn cuối chạy qua, nằm chung trang với chữ ký.",
-   "Tại Keep with next là giữ đoạn này dính liền với phần kế tiếp.",
-   "Khoan! Chức vụ trang trước, tên trang sau? Bấm vô bảng chữ ký, Layout, Properties, thẻ Row.",
-   "Bỏ dấu tích đầu tiên trong mục Options là chức vụ và tên về chung."
   ],
   "ghim": "",
   "tep": null
