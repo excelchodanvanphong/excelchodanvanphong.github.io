@@ -1,6 +1,42 @@
 /* Sinh tự động bằng dong_bo_web.py bai-hoc, không sửa tay. */
 window.BAI_HOC = [
  {
+  "ma": "206",
+  "ten": "gom 5 lỗi giấy mời; NĐ 30 Phụ lục III Mẫu 1.7",
+  "ngay": "2026-12-24",
+  "video": "7722629261386992897",
+  "tom_tat": "",
+  "loi": [
+   "Giấy mời họp vừa gửi đã bị thu hồi, sai tới năm chỗ.",
+   "Một: ký hiệu giấy mời phải có chữ GM.",
+   "Hai: có chữ giấy mời rồi thì ghi thẳng tên cuộc họp, bỏ V/v.",
+   "Ba: ghi trân trọng kính mời, không ghi Kính gửi.",
+   "Bốn: phải có dòng Chủ trì, nằm trên dòng Thời gian.",
+   "Năm: hết nội dung là dấu chấm, gạch chéo, chấm.",
+   "Sửa đủ năm chỗ là đây. Anh em chụp lại mà soát."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "208",
+  "ten": "Page Setup, Selected text; NĐ 30 Phụ lục I Phần I mục 2",
+  "ngay": "2026-12-23",
+  "video": "7722445233530653973",
+  "tom_tat": "",
+  "loi": [
+   "Xoay ngang có một trang, mà cả văn bản xoay theo hết.",
+   "Đây là cách xoay đúng một trang.",
+   "Đầu tiên, bôi đen tên bảng và cả bảng.",
+   "Vô thẻ Layout, bấm mũi tên nhỏ ở góc nhóm Page Setup.",
+   "Chọn Landscape, ô Apply to chọn Selected text, rồi bấm OK.",
+   "Đúng trang có bảng xoay ngang, mấy trang kia vẫn dọc.",
+   "Khoan! Nghị định 30: văn bản để dọc, có bảng, biểu mới được trình bày theo chiều ngang."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
   "ma": "205",
   "ten": "gom 5 lỗi khi soạn kế hoạch; NĐ 30 Phụ lục I mục II.3, II.6, II.9",
   "ngay": "2026-12-23",
@@ -160,42 +196,6 @@ window.BAI_HOC = [
    "ROW là số hàng bên lề trái, trừ một dòng tiêu đề là ra số thứ tự.",
    "Giờ xóa dòng nào, số cũng tự dồn lại.",
    "Khoan! Chèn thêm dòng thì ô số bị trống. Bấm vô ô đó, nhấn Ctrl D."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "197",
-  "ten": "Mã 2610, 2611, 260E, 2709 + Alt+X ra ký hiệu",
-  "ngay": "2026-12-17",
-  "video": "7720027420358610196",
-  "tom_tat": "",
-  "loi": [
-   "Cần ô vuông, gõ 2610, nhấn Alt X.",
-   "Không cần mở Symbol ra tìm từng cái.",
-   "Đầu tiên, đặt con trỏ ngay chỗ cần ô vuông, gõ 2610.",
-   "Nhấn Alt X, bốn con số biến thành ô vuông liền.",
-   "Muốn ô có sẵn dấu tích thì gõ 2611, cũng nhấn Alt X.",
-   "Cái điện thoại gõ 260E, lá thư gõ 2709.",
-   "Khoan! Gõ mã dính sau con số là nó ra chữ lạ. Gõ dấu cách trước đã."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "196",
-  "ten": "Gõ +---+ Enter ra bảng, Tab thêm dòng, Enter đầu ô đầu tiên",
-  "ngay": "2026-12-17",
-  "video": "7720126250840378645",
-  "tom_tat": "",
-  "loi": [
-   "Cần kẻ cái bảng trong Word, gõ dấu cộng với dấu trừ là ra.",
-   "Đầu tiên, gõ một dấu cộng, rồi giữ dấu trừ cho dài bằng cột đầu.",
-   "Gõ thêm dấu cộng là xong một cột. Cột nào rộng thì gõ nhiều dấu trừ.",
-   "Chốt bằng dấu cộng, nhấn Enter, bảng hiện ra liền.",
-   "Điền tới ô cuối, nhấn Tab là có thêm dòng mới.",
-   "Khoan! Bảng nằm sát đầu trang, hết chỗ gõ tiêu đề. Bấm vô đầu ô đầu tiên, nhấn Enter.",
-   "Bảng tự lùi xuống một dòng, gõ tên bảng vô là xong."
   ],
   "ghim": "",
   "tep": null
