@@ -165,42 +165,6 @@ window.BAI_HOC = [
   "tep": null
  },
  {
-  "ma": "199",
-  "ten": "In Excel rớt cột: Ctrl+P Fit All Columns, Print Titles",
-  "ngay": "2026-12-18",
-  "video": "7720590743798107413",
-  "tom_tat": "",
-  "loi": [
-   "Trong Excel, khi in bị rớt cột sang trang khác.",
-   "Đây là cách xử lý đơn giản.",
-   "Đầu tiên, nhấn Ctrl P, nhìn xuống ô cuối cùng bên trái.",
-   "Bấm vô đó, chọn dòng thứ ba, Fit All Columns.",
-   "Cả năm cột nằm gọn một tờ, còn đủ chỗ ký.",
-   "Khoan! Danh sách dài, tờ sau mất dòng tiêu đề. Vô Page Layout, bấm Print Titles.",
-   "Ở ô Rows to repeat, bấm chọn dòng tiêu đề, rồi OK. Tờ nào cũng có."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "198",
-  "ten": "Số thứ tự Excel =ROW()-1, Ctrl+Enter, Ctrl+D",
-  "ngay": "2026-12-18",
-  "video": "7720416102316133653",
-  "tom_tat": "",
-  "loi": [
-   "Xóa một người, số thứ tự bị hụt, phải gõ lại hết.",
-   "Đây là cách cho nó tự đánh lại.",
-   "Đầu tiên, bôi đen cột số, gõ dấu bằng, ROW, mở ngoặc, đóng ngoặc, trừ 1.",
-   "Đừng nhấn Enter, nhấn Ctrl Enter là cả cột ra số.",
-   "ROW là số hàng bên lề trái, trừ một dòng tiêu đề là ra số thứ tự.",
-   "Giờ xóa dòng nào, số cũng tự dồn lại.",
-   "Khoan! Chèn thêm dòng thì ô số bị trống. Bấm vô ô đó, nhấn Ctrl D."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
   "ma": "56",
   "ten": "Thuế lương 2026: 5 bậc so với 7 bậc, công thức Excel một bảng mốc",
   "ngay": "2026-11-09",
