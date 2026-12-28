@@ -1,6 +1,143 @@
 /* Sinh tự động bằng dong_bo_web.py bai-hoc, không sửa tay. */
 window.BAI_HOC = [
  {
+  "ma": "223",
+  "ten": "Công văn của chi bộ sai 5 chỗ; Hướng dẫn 05-HD/VPTW",
+  "ngay": "2026-12-28",
+  "video": "7724103700062457109",
+  "tom_tat": "",
+  "loi": [
+   "Công văn của chi bộ bị trả lại, sai tới năm chỗ.",
+   "Một: ghi đủ chữ về việc, in nghiêng, không viết tắt V/v.",
+   "Hai: ký hiệu phải có chữ CV, nằm trước chữ CB.",
+   "Ba: tháng 3 để nguyên. Tháng 1, tháng 2 mới thêm số 0.",
+   "Bốn: Kính gửi in nghiêng, dòng cuối cũng là dấu chấm phẩy.",
+   "Năm: phó bí thư ký vẫn ghi T/M chi bộ, không ghi KT.",
+   "Sửa đủ năm chỗ là đây. Anh em chụp lại mà soát."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "230",
+  "ten": "Copies, Collated, ô Pages; chờ giấy Cedar mới chèn đoạn quảng cáo",
+  "ngay": "2026-12-27",
+  "video": "7723776319724457268",
+  "tom_tat": "",
+  "loi": [
+   "Trong Word, khi in nhiều bộ, phải ngồi xếp lại từng trang.",
+   "Đây là cách xử lý đơn giản.",
+   "Đầu tiên, nhấn Ctrl P, gõ số bộ vô ô Copies.",
+   "Kéo xuống dưới, chọn dòng Collated, có dãy số một, hai, ba.",
+   "Máy ra đủ từng bộ, cầm lên là bấm ghim liền.",
+   "Tại lỡ chọn Uncollated: in hết các trang một, rồi mới tới trang hai.",
+   "Khoan! Chỉ sửa trang hai thì gõ số hai vô ô Pages, khỏi in lại cả bộ."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "225",
+  "ten": "Canh giữa ô bảng Word vẫn lệch; thao tác thử trên Word 2021",
+  "ngay": "2026-12-27",
+  "video": "7723936545073581333",
+  "tom_tat": "",
+  "loi": [
+   "Trong Word, đã canh giữa ô rồi mà chữ vẫn bị lệch.",
+   "Đây là cách xử lý đơn giản.",
+   "Đầu tiên, bôi đen cả bảng, bấm chuột phải, chọn Paragraph.",
+   "Ô Special chọn none, ô After gõ số 0, rồi bấm OK.",
+   "Chữ về ngay chính giữa ô, cả ngang lẫn dọc.",
+   "Tại bảng ăn theo kiểu đoạn văn: thụt đầu dòng, chừa trống phía dưới.",
+   "Khoan! Còn một ô lệch lên? Bấm vô cuối chữ, nhấn Delete bỏ dòng trống."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "222",
+  "ten": "Biên bản họp chi bộ sai 5 chỗ; Hướng dẫn 05-HD/VPTW",
+  "ngay": "2026-12-27",
+  "video": "7723750119929040129",
+  "tom_tat": "",
+  "loi": [
+   "Biên bản họp chi bộ gõ theo mẫu cơ quan, sai tới năm chỗ.",
+   "Một: góc phải ghi Đảng Cộng sản Việt Nam, không ghi Quốc hiệu.",
+   "Hai: số 12, gạch nối, BB, rồi mới gạch chéo, CB.",
+   "Ba: ngày 5 thì phải thêm số 0 phía trước.",
+   "Bốn: chỗ ký là Người ghi biên bản và Chủ trì hội nghị.",
+   "Năm: chữ Nơi nhận để đứng, gạch chân, không đậm nghiêng.",
+   "Sửa đủ năm chỗ là đây. Anh em chụp lại mà soát."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "227",
+  "ten": "QUẢNG CÁO Tuborg Pháo Borg: lưu, tắt máy, Shake Pull Celebrate; CHỜ nhãn hàng duyệt, ghép template CapCut",
+  "ngay": "2026-12-26",
+  "video": "7723606809214258452",
+  "tom_tat": "",
+  "loi": [],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "221",
+  "ten": "Đề tài 1,3M lượt xem ở kênh khác; không gắn quy định",
+  "ngay": "2026-12-26",
+  "video": "7723570350205750534",
+  "tom_tat": "",
+  "loi": [
+   "Đáp án trắc nghiệm gõ bằng dấu cách, câu nào cũng lệch cột.",
+   "Đây là cách cho cả đề thẳng cột một lượt.",
+   "Đầu tiên, bôi đen cả đề, nhấn Ctrl H.",
+   "Ô trên gõ dấu mũ, W, B chấm. Ô dưới gõ dấu mũ, T, B chấm. Bấm Replace All.",
+   "Làm y vậy với C và D. Khoảng trắng thành Tab hết.",
+   "Bôi đen lại, bấm lên thước ba chỗ, làm mốc cho B, C, D.",
+   "A, B, C, D thẳng cột hết cả đề.",
+   "Khoan! Đáp án dài thì chia hai dòng, mỗi dòng hai đáp án, một mốc là đủ.",
+   "Gửi cho thầy cô đang ra đề thi nha anh em!"
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "220",
+  "ten": "Đề tài 844K lượt xem sau 3 ngày ở kênh khác; không gắn quy định",
+  "ngay": "2026-12-26",
+  "video": "7723382834114612486",
+  "tom_tat": "",
+  "loi": [
+   "Canh dấu hai chấm bằng dấu cách, sửa một chữ là lệch liền.",
+   "Đây là cách cho nó đứng yên một hàng.",
+   "Đầu tiên, xóa hết dấu cách, nhấn Tab một cái trước dấu hai chấm.",
+   "Bôi đen mấy dòng đó, bấm lên thước, ngay chỗ muốn canh.",
+   "Giờ sửa chữ dài thêm, dấu hai chấm vẫn đứng yên.",
+   "Khoan! Không thấy thước thì vô thẻ View, tích vô ô Ruler."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "217",
+  "ten": "Trùng đề tài mã 175, chỉ đăng một bản; đề tài 4,3M lượt xem ở kênh khác; lỗi bố cục, không gắn quy định",
+  "ngay": "2026-12-25",
+  "video": "7723193210281004308",
+  "tom_tat": "",
+  "loi": [
+   "Chữ trong Word cách xa nhau, xóa hoài khoảng trắng vẫn còn nguyên.",
+   "Đây là cách xử lý đơn giản.",
+   "Đầu tiên, bôi đen đúng đoạn bị lỗi, rồi nhấn Ctrl H.",
+   "Ô trên gõ dấu mũ với chữ L thường. Ô dưới gõ một dấu cách. Bấm Replace All.",
+   "Chữ khít lại liền, hai lề vẫn thẳng.",
+   "Tại chép từ nơi khác về, cuối dòng dính dấu ngắt dòng. Word căn đều nên kéo giãn chữ ra.",
+   "Khoan! Word hỏi có tìm tiếp phần còn lại không thì bấm No, kẻo tiêu đề hai dòng dính làm một."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
   "ma": "206",
   "ten": "gom 5 lỗi giấy mời; NĐ 30 Phụ lục III Mẫu 1.7",
   "ngay": "2026-12-24",
