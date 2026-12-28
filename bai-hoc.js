@@ -73,16 +73,6 @@ window.BAI_HOC = [
   "tep": null
  },
  {
-  "ma": "227",
-  "ten": "QUẢNG CÁO Tuborg Pháo Borg: lưu, tắt máy, Shake Pull Celebrate; CHỜ nhãn hàng duyệt, ghép template CapCut",
-  "ngay": "2026-12-26",
-  "video": "7723606809214258452",
-  "tom_tat": "",
-  "loi": [],
-  "ghim": "",
-  "tep": null
- },
- {
   "ma": "221",
   "ten": "Đề tài 1,3M lượt xem ở kênh khác; không gắn quy định",
   "ngay": "2026-12-26",
@@ -205,98 +195,6 @@ window.BAI_HOC = [
    "Bốn: hết bài chỉ có dấu chấm, bỏ gạch chéo phía sau.",
    "Năm: thay mặt chi bộ thì ghi T gạch chéo M.",
    "Sửa đủ năm chỗ là đây. Anh em chụp lại mà soát."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "207",
-  "ten": "mục lục tự động, F9; chạy thật Word 2021",
-  "ngay": "2026-12-21",
-  "video": "7721706383866907924",
-  "tom_tat": "",
-  "loi": [
-   "Sửa báo cáo xong là mục lục sai hết số trang.",
-   "Đây là cách để số trang tự nhảy.",
-   "Đầu tiên, bôi đen tên từng mục, nhấn Ctrl, Alt, số 1.",
-   "Xóa mục lục gõ tay, để con trỏ ngay chỗ đó.",
-   "Vô thẻ References, bấm Table of Contents.",
-   "Chọn dòng Custom, rồi bấm OK, có mục lục mới.",
-   "Sau này sửa báo cáo, bấm vô mục lục, nhấn F9.",
-   "Chọn Update entire table, bấm OK, số trang tự nhảy đúng.",
-   "Khoan! Tên mục hóa xanh thì bấm chuột phải vô Heading 1, chọn Modify, đổi lại chữ đen."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "200",
-  "ten": "Table Properties > Row: Exactly đổi thành At least; chữ đè nhau thì Ctrl + 1",
-  "ngay": "2026-12-21",
-  "video": "7721510026728295701",
-  "tom_tat": "",
-  "loi": [
-   "Trong Word, khi gõ chữ vô bảng, bị che mất một nửa.",
-   "Đây là cách xử lý đơn giản.",
-   "Đầu tiên, bôi đen cả bảng, bấm chuột phải, chọn Table Properties.",
-   "Qua thẻ Row, đổi chữ Exactly thành At least, rồi bấm OK.",
-   "Hàng tự cao lên theo chữ, hiện đủ hết.",
-   "Tại Exactly khóa cứng chiều cao hàng, chữ dài hơn là bị cắt.",
-   "Khoan! Chữ đè lên nhau là do giãn dòng. Bôi đen, nhấn Ctrl 1 là hết."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "202",
-  "ten": "BB, bỏ dòng địa danh ngày tháng, bỏ V/v, giờ kết thúc, thư ký ký bên trái",
-  "ngay": "2026-12-20",
-  "video": "7721166011747028245",
-  "tom_tat": "",
-  "loi": [
-   "Biên bản họp bị trả lại, soát hoài không biết sai chỗ nào.",
-   "Một: biên bản viết tắt là BB, không phải BBH.",
-   "Hai: mẫu biên bản không có dòng địa danh, ngày tháng ở đây.",
-   "Ba: có chữ biên bản rồi thì ghi thẳng tên cuộc họp, bỏ V/v.",
-   "Bốn: câu cuối phải ghi rõ họp xong lúc mấy giờ, ngày nào.",
-   "Năm: thư ký ký bên trái, chủ tọa ký bên phải.",
-   "Sửa đủ năm chỗ là đây. Anh em chụp lại mà soát."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "203",
-  "ten": "Trích yếu in thường, Kính gửi, 1., a), KT.",
-  "ngay": "2026-12-19",
-  "video": "7720791555811953941",
-  "tom_tat": "",
-  "loi": [
-   "Báo cáo tổng kết năm bị trả lại, sai tới năm chỗ.",
-   "Một: tên báo cáo viết in thường, đậm, không in hoa hết.",
-   "Hai: báo cáo gửi cấp trên thì phải có dòng Kính gửi.",
-   "Ba: sau số 1 là dấu chấm, không phải gạch chéo.",
-   "Bốn: sau chữ a, chữ b là dấu đóng ngoặc.",
-   "Năm: phó giám đốc ký thay, sau chữ KT phải có dấu chấm.",
-   "Sửa đủ năm chỗ là đây. Anh em chụp lại mà soát."
-  ],
-  "ghim": "",
-  "tep": null
- },
- {
-  "ma": "201",
-  "ten": "Alt + Shift + mũi tên lên, xuống; nhiều hàng thì bôi đen",
-  "ngay": "2026-12-19",
-  "video": "7720953524980288788",
-  "tom_tat": "",
-  "loi": [
-   "Trong Word, đổi chỗ hàng trong bảng, khỏi cần cắt dán.",
-   "Đầu tiên, bấm chuột vô hàng cần dời, ô nào cũng được.",
-   "Giữ Alt với Shift, bấm mũi tên lên. Mỗi lần bấm, hàng leo một bậc.",
-   "Cột số thứ tự đánh tự động thì số cũng tự xếp lại.",
-   "Muốn kéo xuống thì bấm mũi tên xuống.",
-   "Dời hai, ba hàng liền nhau thì bôi đen hết rồi bấm.",
-   "Khoan! Bấm lố tay, hàng leo lên trên tiêu đề luôn. Bấm mũi tên xuống là về."
   ],
   "ghim": "",
   "tep": null
