@@ -1,6 +1,60 @@
 /* Sinh tự động bằng dong_bo_web.py bai-hoc, không sửa tay. */
 window.BAI_HOC = [
  {
+  "ma": "234",
+  "ten": "Giấy nghỉ phép sai 5 chỗ; Mẫu 1.10 Phụ lục III Nghị định 30",
+  "ngay": "2026-12-30",
+  "video": "7724862289945447701",
+  "tom_tat": "",
+  "loi": [
+   "Giấy nghỉ phép bị văn thư trả lại vì sai năm chỗ.",
+   "Một: giấy nghỉ phép viết tắt là GNP, không phải NP.",
+   "Hai: phải ghi ngày của đơn đề nghị nghỉ phép.",
+   "Ba: ghi nghỉ đến hết ngày nào, nghỉ ở đâu.",
+   "Bốn: thêm câu số ngày nghỉ này tính vào phép năm.",
+   "Năm: Nơi nhận ghi tên người nghỉ, không ghi Như trên.",
+   "Sửa đủ năm chỗ là đây. Anh em chụp lại mà soát."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "224",
+  "ten": "Quyết định thành lập tổ sai 5 chỗ; Mẫu 1.2 Phụ lục III Nghị định 30",
+  "ngay": "2026-12-29",
+  "video": "7724492969725807892",
+  "tom_tat": "",
+  "loi": [
+   "Quyết định thành lập tổ bị trả lại, sai tới năm chỗ.",
+   "Một: trên phần căn cứ phải có dòng chức vụ người ra quyết định.",
+   "Hai: căn cứ là luật thì ghi tên luật, không ghi số hiệu.",
+   "Ba: trong mẫu ghi Theo đề nghị, không ghi Xét đề nghị.",
+   "Bốn: chữ quyết định ở giữa phải có dấu hai chấm.",
+   "Năm: Nơi nhận ghi Như Điều 3, không ghi Như trên.",
+   "Sửa đủ năm chỗ là đây. Anh em chụp lại mà soát."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
+  "ma": "226",
+  "ten": "Hình chèn vô Word bị cắt; thao tác thử trên Word 2021",
+  "ngay": "2026-12-28",
+  "video": "7724315311448624405",
+  "tom_tat": "",
+  "loi": [
+   "Trong Word, khi chèn hình, hình bị cắt chỉ còn một khúc.",
+   "Đây là cách xử lý đơn giản.",
+   "Đầu tiên, bấm vô khúc hình còn thấy, rồi nhấn Ctrl 1.",
+   "Hình hiện đủ, chữ trong bài vẫn giữ nguyên giãn dòng.",
+   "Tại giãn dòng đang khóa cứng 18 pt, hình cao hơn là bị cắt.",
+   "Khoan! Hình trong bảng bị cắt là do chiều cao hàng bị khóa.",
+   "Chuột phải, Table Properties, thẻ Row, đổi Exactly thành At least."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
   "ma": "223",
   "ten": "Công văn của chi bộ sai 5 chỗ; Hướng dẫn 05-HD/VPTW",
   "ngay": "2026-12-28",
