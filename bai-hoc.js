@@ -1,6 +1,24 @@
 /* Sinh tự động bằng dong_bo_web.py bai-hoc, không sửa tay. */
 window.BAI_HOC = [
  {
+  "ma": "235",
+  "ten": "Bản sao y giấy sai 5 chỗ; NĐ 30 PL I Phần II mục II, Mẫu 3.1 PL III",
+  "ngay": "2026-12-31",
+  "video": "7725233734588435733",
+  "tom_tat": "",
+  "loi": [
+   "Bản sao y đóng dấu rồi vẫn bị trả, sai năm chỗ.",
+   "Một: chỉ ghi Sao y, bỏ hai chữ bản chính.",
+   "Hai: kẻ một đường liền hết chiều ngang, ngay trên phần sao.",
+   "Ba: ký hiệu bản sao y là SY.",
+   "Bốn: ghi đủ địa danh và ngày tháng năm sao.",
+   "Năm: phần sao cũng phải có Nơi nhận.",
+   "Sửa đủ năm chỗ là đây. Anh em chụp lại mà soát."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
   "ma": "234",
   "ten": "Giấy nghỉ phép sai 5 chỗ; Mẫu 1.10 Phụ lục III Nghị định 30",
   "ngay": "2026-12-30",
