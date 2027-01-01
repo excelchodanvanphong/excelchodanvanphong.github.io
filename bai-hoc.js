@@ -1,6 +1,24 @@
 /* Sinh tự động bằng dong_bo_web.py bai-hoc, không sửa tay. */
 window.BAI_HOC = [
  {
+  "ma": "236",
+  "ten": "Giấy giới thiệu sai 5 chỗ; Mẫu 1.8 Phụ lục III Nghị định 30",
+  "ngay": "2027-01-01",
+  "video": "7725609400454499604",
+  "tom_tat": "",
+  "loi": [
+   "Giấy giới thiệu mang tới nơi bị trả về, sai năm chỗ.",
+   "Một: giấy giới thiệu viết tắt là GGT, không phải GT.",
+   "Hai: mẫu không có Kính gửi, vô thẳng câu trân trọng giới thiệu.",
+   "Ba: ghi đúng tên nơi được cử đến, không ghi chung chung.",
+   "Bốn: ghi giấy có giá trị đến hết ngày nào.",
+   "Năm: họ tên người ký viết in thường.",
+   "Sửa đủ năm chỗ là đây. Anh em chụp lại mà soát."
+  ],
+  "ghim": "",
+  "tep": null
+ },
+ {
   "ma": "235",
   "ten": "Bản sao y giấy sai 5 chỗ; NĐ 30 PL I Phần II mục II, Mẫu 3.1 PL III",
   "ngay": "2026-12-31",
